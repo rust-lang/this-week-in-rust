@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Building a fail-closed security boundary between an LLM and Telegram in Rust](https://ilodezis.github.io/gramcp/notes/rust-security-boundary/)
+
 ### Research
 
 ### Miscellaneous
