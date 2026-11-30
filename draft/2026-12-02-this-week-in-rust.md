@@ -47,6 +47,7 @@ and just ask the editors to select the category.
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
+* [The TransCompilator (tc_r1) v0.2.0: A Deterministic English-to-ELF64/Wasm Compiler in std-Only Rust](https://dev.to/addicted_to_her/the-transcompilator-tcr1-v020-a-deterministic-english-to-elf64wasm-compiler-in-std-only-rust-1c8p)
 
 ### Observations/Thoughts
 
