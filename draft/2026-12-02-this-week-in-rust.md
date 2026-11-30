@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Hardening an AI Browser MCP Without Stripping CSP: Origin-Guarded Iframes, Fail-Fast Batching & 17 Adversarial Probes](https://wasabihu.github.io/blog/posts/sessfork-v031-security-hardening-en/)
+
 ### Rust Walkthroughs
 
 ### Research
