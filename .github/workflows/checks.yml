@@ -2,9 +2,9 @@ name: Correctness Checks
 on:
   pull_request:
 
-  # We avoid running the push event on PR branches so that
-  # they are instead run through pull_request and we get the PR base
-  # revision for use below.
+  # PR jobs check out GitHub's test merge. Use its first parent (HEAD^1),
+  # the target branch commit GitHub merged into, as the comparison baseline.
+  # https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#how-the-merge-branch-affects-your-workflow
   push:
     branches:
       - main
@@ -63,7 +63,7 @@ jobs:
         run: |
             set +e
             inspect_links_args=(
-                --since "${{ github.event.pull_request.base.sha }}"
+                --since HEAD^1
                 --show-warnings
             )
             if [[ "$DENY_PROJECT_TOOLING_LINKS" == true ]]; then
@@ -96,10 +96,9 @@ jobs:
         if: ${{ !cancelled() && github.event_name == 'pull_request' }}
         shell: bash
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
           CHECK_OUTPUT_FILE: ${{ runner.temp }}/template-pr.txt
         run: |
-            if ! git diff --quiet "$BASE_SHA" HEAD -- draft/DRAFT_TEMPLATE; then
+            if ! git diff --quiet HEAD^1 HEAD -- draft/DRAFT_TEMPLATE; then
                 echo "* warning: The draft template has been edited; did you mean to edit the latest draft?" \
                     | tee "$CHECK_OUTPUT_FILE"
             fi
