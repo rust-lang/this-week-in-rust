@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Zero External Crates: Building a 1.2 MB, 23-Driver AI Sidecar in Pure Rust std](https://dev.to/umairbaig8/zero-external-crates-building-a-12-mb-23-driver-ai-sidecar-in-pure-rust-std-6dj)
+
 ### Research
 
 ### Miscellaneous
