@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Where your stack lives can move a benchmark by 50%](https://heikoseeberger.de/2026-12-01-stack-position/)
+
 ### Research
 
 ### Miscellaneous
