@@ -123,6 +123,8 @@ need testing.
 
 Are you a new or experienced speaker looking for a place to share something cool? This section highlights events that are being planned and are accepting submissions to join their event as a speaker.
 
+* [**PLRust '27** (First Workshop on Programming Language Exploration into Rust)](https://2027.programmingconference.org/home/plrust-2027), co-located with ‹Programming› '27 | 2026-12-14 AoE (Talk proposal deadline) | Kyoto, Japan | 2027-03-15
+
 <!-- CFPs go here, use this format: * [**event name**](URL to CFP)| Date CFP closes in YYYY-MM-DD | city,state,country | Date of event in YYYY-MM-DD -->
 <!-- or if none - *No Calls for papers or presentations were submitted this week.* -->
 
