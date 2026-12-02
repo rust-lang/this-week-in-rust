@@ -1,4 +1,4 @@
-<img width="725" height="126" alt="image" src="https://github.com/user-attachments/assets/df4881e6-b137-4f7b-995b-a09a113f1f75" />Title: This Week in Rust 680
+Title: This Week in Rust 680
 Number: 680
 Date: 2026-12-02
 Category: This Week in Rust
