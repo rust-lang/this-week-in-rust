@@ -51,6 +51,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 * [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
+* [Building a Strictly Safe (#![forbid(unsafe_code)]) Arena-Allocated Doubly Linked List Driven by a Fuzzy Evolutionary Algorithm in Rust](https://dev.to/koolkiyo/building-a-strictly-safe-forbidunsafecode-arena-allocated-doubly-linked-list-driven-by-a-16me)
+
+
 
 ### Rust Walkthroughs
 
