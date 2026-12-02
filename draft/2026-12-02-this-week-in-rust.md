@@ -56,6 +56,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 * [Where your stack lives can move a benchmark by 50%](https://heikoseeberger.de/2026-12-01-stack-position/)
 * [Loco 1.3 for Laravel developers](https://dev.to/axvidev/loco-13-for-laravel-developers-sessions-retries-unique-jobs-and-notifications-side-by-side-4686)
+* [video] [series] [Don't Deploy Your Rust API Until You Watch This](https://youtu.be/M8NT8bw6oCg)
 
 ### Research
 
