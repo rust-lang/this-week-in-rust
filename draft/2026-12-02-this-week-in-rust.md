@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 * [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
+* [Anthropic Moved Claude's API to Rust. Here's Why Developers Are Learning Rust in 2026](https://medium.com/@prakhar.eduonix/anthropic-moved-claudes-api-to-rust-here-s-why-developers-are-learning-rust-in-2026-ee450510fca2)
 
 ### Rust Walkthroughs
 
