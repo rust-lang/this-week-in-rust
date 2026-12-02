@@ -50,9 +50,12 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
+
 ### Rust Walkthroughs
 
 * [Where your stack lives can move a benchmark by 50%](https://heikoseeberger.de/2026-12-01-stack-position/)
+* [Loco 1.3 for Laravel developers](https://dev.to/axvidev/loco-13-for-laravel-developers-sessions-retries-unique-jobs-and-notifications-side-by-side-4686)
 
 ### Research
 
