@@ -50,6 +50,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [How to Eliminate "use xxx::prelude::*"](https://edvong.com/eliminate-prelude-imports/)
 * [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
 
 ### Rust Walkthroughs
