@@ -50,7 +50,13 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
+
 ### Rust Walkthroughs
+
+* [How to Eliminate "use xxx::prelude::*"](https://edvong.com/eliminate-prelude-imports/)
+* [Where your stack lives can move a benchmark by 50%](https://heikoseeberger.de/2026-12-01-stack-position/)
+* [Loco 1.3 for Laravel developers](https://dev.to/axvidev/loco-13-for-laravel-developers-sessions-retries-unique-jobs-and-notifications-side-by-side-4686)
 
 ### Research
 
@@ -58,7 +64,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ## Crate of the Week
 
-<!-- COTW goes here -->
+This week's crate is [relativedelta](https://crates.io/crates/relativedelta), a crate for date rules, compatible with [jiff](https://crates.io/crates/jiff) and [time](https://crates.io/crates/time).
+
+Thanks to [Tim Gorm Kaas-Rasmussen Olsen](https://users.rust-lang.org/t/crate-of-the-week/2704/1731) for the self-suggestion!
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
@@ -97,9 +105,85 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ## Updates from the Rust Project
 
-<!-- Rust updates go here -->
+667 pull requests were [merged in the last week][merged]
+
+[merged]: https://github.com/search?q=is%3Apr+org%3Arust-lang+is%3Amerged+merged%3A2026-11-24..2026-12-01
+
+#### Compiler
+* [do not lint `drop_bounds`, `dyn_drop`, `trivial_bounds` and const param names on items from external macros](https://github.com/rust-lang/rust/pull/166634)
+* [do not lint `non_camel_case_types`, `unused_parens`, `unused_braces` and `unused_qualifications` on items from external macros](https://github.com/rust-lang/rust/pull/166682)
+* [few perf tweaks and cleanups in `simplify_cfg`](https://github.com/rust-lang/rust/pull/166720)
+* [GPU offload: generic kernels in a lib](https://github.com/rust-lang/rust/pull/166061)
+* [perf: improve looking up previously scanned items in dead-code](https://github.com/rust-lang/rust/pull/166264)
+* [perf: remove cache in `TypeRelating`](https://github.com/rust-lang/rust/pull/166454)
+* [rustc-lint: avoid allocation and Ident reconstruction in `find_duplicated_parameters`](https://github.com/rust-lang/rust/pull/166492)
+* [store MIR statements in ThinVec](https://github.com/rust-lang/rust/pull/166759)
+
+#### Library
+* [core: constify the unstable `copy_from_str`](https://github.com/rust-lang/rust/pull/166488)
+* [implement `OpenOptions::nofollow`](https://github.com/rust-lang/rust/pull/166355)
+* [implement `Result::is_ok_or` and `Result::is_err_or`](https://github.com/rust-lang/rust/pull/166741)
+* [optimize `ArrayWindows::nth`](https://github.com/rust-lang/rust/pull/166663)
+* [perf: remove an unnecessary allocation from `char_iter.collect::<String>()`](https://github.com/rust-lang/rust/pull/166729)
+* [remove `Box::into_boxed_slice`](https://github.com/rust-lang/rust/pull/166556)
+* [share retain implementation between Vec and VecDeque](https://github.com/rust-lang/rust/pull/164252)
+* [time: add `Duration` extractors for units larger than second](https://github.com/rust-lang/rust/pull/165624)
+
+#### Cargo
+* [clean: Don't double count hardlinks when actually cleaning](https://github.com/rust-lang/cargo/pull/17805)
+* [git: check out with CLI via `-Zgit=checkout`](https://github.com/rust-lang/cargo/pull/17813)
+* [git: run gc in foreground to avoid race](https://github.com/rust-lang/cargo/pull/17818)
+* [profiles: line-tables-only on nightly only](https://github.com/rust-lang/cargo/pull/17797)
+* [script: Skip a UTF-8 BOM before parsing the frontmatter](https://github.com/rust-lang/cargo/pull/17806)
+* [drop support for old `build-dir` layout](https://github.com/rust-lang/cargo/pull/17827)
+* [config: delegate `Definition` origin to `Origin` and precedence to `Scope`](https://github.com/rust-lang/cargo/pull/17822)
+* [enable rustc's terminal-url on nightly](https://github.com/rust-lang/cargo/pull/17772)
+* [stop uplifting rlibs](https://github.com/rust-lang/cargo/pull/17715)
+
+#### Rustdoc
+* [fix `impl MyTrait for !` syntax highlighting](https://github.com/rust-lang/rust/pull/166538)
+* [use source snippet to render `include_*` literals](https://github.com/rust-lang/rust/pull/166414)
+
+#### Clippy
+* [`needless_bool`: don't lint when there is a cfg attribute](https://github.com/rust-lang/rust-clippy/pull/18147)
+* [`non_zero_suggestions`: don't lint non-`From::from` calls](https://github.com/rust-lang/rust-clippy/pull/18144)
+* [fix `inline_trait_bounds` giving a faulty suggestion](https://github.com/rust-lang/rust-clippy/pull/18133)
+* [move all lint module declarations to be before use and other module declarations](https://github.com/rust-lang/rust-clippy/pull/18134)
+
+#### Rust-Analyzer
+* [don't force-capture locals of `ref` async closure params](https://github.com/rust-lang/rust-analyzer/pull/23739)
+* [handle integer width and signedness correctly in consteval intrinsics](https://github.com/rust-lang/rust-analyzer/pull/23680)
+* [handle non-UTF-8 files consistently](https://github.com/rust-lang/rust-analyzer/pull/23716)
+* [normalize line endings during `VFS::set_file_contents`](https://github.com/rust-lang/rust-analyzer/pull/23332)
+* [hir-expand: improve missing proc-macro expander errors](https://github.com/rust-lang/rust-analyzer/pull/23726)
 
 ### Rust Compiler Performance Triage
+
+This week, we go back to benchmarking `full` debug-info rather than `line-tables-only` to restore benchmark coverage,
+causing a massive regression that reverts the identical improvement from last week.
+
+Other than this it is a relatively quiet week, with some great improvements landing and no significant regressions.
+Some of the improvements were by removing two no longer useful caches, sharing debuginfo for inlined functions,
+and new early returns in the next trait solver.
+
+Triage done by **@JonathanBrouwer**.
+Revision range: [5debe6a1..b2238fc4](https://perf.rust-lang.org/?start=5debe6a1244452beced762385f88a51857a915fc&end=b2238fc4e6a5d91a6199868df5c3b75694832bd6&absolute=false&stat=instructions%3Au)
+
+**Summary**:
+
+| (instructions:u)                   | mean  | range           | count |
+|:----------------------------------:|:-----:|:---------------:|:-----:|
+| Regressions ❌ <br /> (primary)    | 11.6% | [0.2%, 59.7%]   | 59    |
+| Regressions ❌ <br /> (secondary)  | 9.9%  | [0.2%, 30.6%]   | 47    |
+| Improvements ✅ <br /> (primary)   | -0.7% | [-3.3%, -0.1%]  | 135   |
+| Improvements ✅ <br /> (secondary) | -1.9% | [-76.8%, -0.1%] | 168   |
+| All ❌✅ (primary)                 | 3.0%  | [-3.3%, 59.7%]  | 194   |
+
+
+1 Regression, 13 Improvements, 14 Mixed; 5 of them in rollups
+210 artifact comparisons made in total
+
+[Full report here](https://github.com/rust-lang/rustc-perf/blob/8324e06b6df77580833c61fb05caf849c42ada83/triage/2026/2026-11-30.md)
 
 <!-- Perf results go here -->
 
@@ -171,16 +255,6 @@ Let us know if you would like your PRs, Tracking Issues or RFCs to be tracked as
 Rusty Events between 2026-12-02 - 2026-12-30 🦀
 
 ### Virtual
-* 2026-11-26 | Virtual | [betterCode() Rust](https://rust.bettercode.eu/)
-    * [**betterCode() Rust 2026**](https://rust.bettercode.eu/)
-* 2026-11-28 | Virtual (Charlottesville, VA, US) | [Charlottesville Rust Meetup](https://www.meetup.com/charlottesville-rust-meetup)
-    * [**Getting Started with Game Development in Rust and Bevy**](https://www.meetup.com/charlottesville-rust-meetup/events/317399210/)
-* 2026-12-01 | Virtual | [Rust 🦀 Maven](https://luma.com/rust-maven)
-    * [**Cursed Rust**](https://luma.com/omlooqv8)
-* 2026-12-01 | Virtual | [ERNI](https://www.eventbrite.es/o/erni-30130841744)
-    * [**Memory-safe by design: How Rust strengthens security in medtech**](https://www.eventbrite.es/e/memory-safe-by-design-how-rust-strengthens-security-in-medtech-tickets-2003651953931)
-* 2026-12-01 | Virtual (London, UK) | [Women in Rust](https://www.meetup.com/women-in-rust)
-    * [**Christmas Coding Challenge - Kick Off!**](https://www.meetup.com/women-in-rust/events/316993134/)
 * 2026-12-02 | Virtual (Cardiff, GB) | [Rust and C++ Cardiff](https://www.meetup.com/rust-and-c-plus-plus-in-cardiff/events/)
     * [**Operating Systems Book Club: Swapping Policies & Complete VM Systems**](https://www.meetup.com/rust-and-c-plus-plus-in-cardiff/events/317485117/)
 * 2026-12-02 | Virtual (Indianapolis, IN, US) | [Indy Rust](https://www.meetup.com/indyrs)
@@ -195,10 +269,16 @@ Rusty Events between 2026-12-02 - 2026-12-30 🦀
     * [**Rust Deep Learning: First Sunday**](https://www.meetup.com/dallasrust/events/316331278/)
 * 2026-12-08 | Virtual (Dallas, TX, US) | [Dallas Rust User Meetup](https://www.meetup.com/dallasrust)
     * [**Second Tuesday**](https://www.meetup.com/dallasrust/events/310254767/)
-* 2026-12-08 | Virtual (London, UK) | [Women in Rust](https://www.meetup.com/women-in-rust)
-    * [**👋 Community Catch Up**](https://www.meetup.com/women-in-rust/events/316993086/)
+* 2026-12-08 | Virtual (London, UK) | [Women in Rust](https://www.meetup.com/women-in-rust/events/)
+    * [**👋 Community Catch Up with Jana & Mara from RustWeek**](https://www.meetup.com/women-in-rust/events/316993086/)
 * 2026-12-12 | Virtual (Charlottesville, VA, US) | [Charlottesville Rust Meetup](https://www.meetup.com/charlottesville-rust-meetup)
     * [**Building a Game with Rust and Bevy: Putting It All Together**](https://www.meetup.com/charlottesville-rust-meetup/events/317399435/)
+* 2026-12-12 | Hybrid (San Carlos de Bariloche, AR) | [Oxidar Org](https://luma.com/user/oxidar)
+    * [**Workshop de Embebidos · Bariloche**](https://luma.com/a46vcdf4)
+* 2026-12-12 | Hybrid (Santa Fe, AR) | [Oxidar Org](https://luma.com/user/oxidar)
+    * [**Workshop de Embebidos · Santa Fe**](https://luma.com/s6xjsts6)
+* 2026-12-12 | Hybrid (San Miguel de Tucumán, AR) | [Oxidar Org](https://luma.com/user/oxidar)
+    * [**Workshop de Embebidos · Tucumán**](https://luma.com/6qoek9ub)
 * 2026-12-15 | Virtual (Washington, DC, US) | [Rust DC](https://www.meetup.com/rustdc)
     * [**Mid-month Rustful**](https://www.meetup.com/rustdc/events/316916636/)
 * 2026-12-16 | Hybrid (Vancouver, CA) | [Vancouver Rust](https://www.meetup.com/vancouver-rust)
@@ -209,6 +289,8 @@ Rusty Events between 2026-12-02 - 2026-12-30 🦀
     * [**Rust Deep Learning: Third Sunday**](https://www.meetup.com/dallasrust/events/316563036/)
 * 2026-12-22 | Virtual (Dallas, TX, US) | [Dallas Rust User Meetup](https://www.meetup.com/dallasrust/events/)
     * [**Fourth Tuesday Rust Bookclub**](https://www.meetup.com/dallasrust/events/310254766/)
+* 2026-12-28 | Virtual | [Cot.rs](https://discord.cot.rs/)
+    * [**Cot.rs Monthly Town Hall**](https://discord.gg/QJS9G4AKp?event=1483942519350759444)
 
 ### Asia
 * 2026-12-12 | Bangalore, IN | [Rust Bangalore](https://hasgeek.com/rustbangalore)
@@ -217,34 +299,12 @@ Rusty Events between 2026-12-02 - 2026-12-30 🦀
     * [**Year End Hack (Rust Meetup December 2026)**](https://forms.gle/2WPUZC3RVLXh21zP9)
 
 ### Europe
-* 2026-11-25 | Amsterdam, NL | [Rust Developers Amsterdam Group](https://www.meetup.com/rust-amsterdam-group)
-    * [**Rust Meetup @ Reclamefolder**](https://www.meetup.com/rust-amsterdam-group/events/317381204/)
-* 2026-11-25 | Dortmund, DE | [Rust Dortmund](https://www.meetup.com/rust-dortmund)
-    * [**On-site Rust Ratatui Workshop in Dortmund**](https://www.meetup.com/rust-dortmund/events/317393392/)
-* 2026-11-26 | Berlin, DE | [Rust Berlin](https://www.meetup.com/rust-berlin/events/)
-    * [**Rust Berlin Talks: The next generation**](https://www.meetup.com/rust-berlin/events/317497055/)
-* 2026-11-26 | Berlin, DE | [Rust Berlin](https://www.meetup.com/rust-berlin/events/)
-    * [**Rust Berlin on location 🏳️‍🌈 – Edition 020**](https://www.meetup.com/rust-berlin/events/317543387/)
-* 2026-11-26 | Copenhagen, DK | [Copenhagen Rust Community](https://www.meetup.com/copenhagen-rust-community)
-    * [**Rust meetup #73 sponsored by Adapt!**](https://www.meetup.com/copenhagen-rust-community/events/317181792/)
-* 2026-11-26 | London, UK | [Rust London User Group](https://www.meetup.com/rust-london-user-group)
-    * [**Rust London x Zed**](https://www.meetup.com/rust-london-user-group/events/317253958/)
-* 2026-11-26 | Manchester, UK | [Rust Manchester](https://www.meetup.com/rust-manchester)
-    * [**Rust Manchester November Code Night**](https://www.meetup.com/rust-manchester/events/317222338/)
-* 2026-11-26 | Stockholm, SE | [Stockholm Rust](https://www.meetup.com/stockholm-rust)
-    * [**Rust Meetup @Lovable**](https://www.meetup.com/stockholm-rust/events/317161063/)
-* 2026-11-28 | Stockholm, SE | [Stockholm Rust](https://www.meetup.com/stockholm-rust)
-    * [**Ferris' Fika Forum #32**](https://www.meetup.com/stockholm-rust/events/317458938/)
-* 2026-11-30 | Augsburg, DE | [Rust Meetup Augsburg](https://rust-augsburg.github.io/meetup)
-    * [**Rust Meetup #22**: Mert Yildiz: Sleepless in Tokio - Channel your inner actor with Rust](https://rust-augsburg.github.io/meetup/Meetup_22.html)
-* 2026-12-01 | Milano, MI, IT | [Rust Language Milan](https://www.meetup.com/rust-language-milano/events/)
-    * [**Web Applications in Rust with Dioxus & Axum**](https://www.meetup.com/rust-language-milan/events/317485676/)
-* 2026-12-01 | Paris, FR | [Rust Paris](https://www.meetup.com/rust-paris)
-    * [**Rust meetup #90**](https://www.meetup.com/rust-paris/events/316865676/)
 * 2026-12-02 | Frankfurt, DE | [Rust Rhein-Main](https://www.meetup.com/rust-rhein-main)
     * [**From Curiosity to Capability: Build Your Own Device Swarm**](https://www.meetup.com/rust-rhein-main/events/317186779/)
 * 2026-12-02 | Köln, DE | [Rust Cologne](https://www.meetup.com/rust-cologne-bonn/events/)
     * [**Rust in December: Streaming Glühwein**](https://www.meetup.com/rustcologne/events/317564826/)
+* 2026-12-03 | Oxford, GB | [Oxford ACCU/Rust Meetup.](https://www.meetup.com/oxford-rust-meetup-group/events/)
+    * [**Don't Just Unwrap Them: Navigating Result<Gift, Grinch>**](https://www.meetup.com/oxford-rust-meetup-group/events/317578580/)
 * 2026-12-04 | Hybrid (Moscow, RU) | [RustCon RU](https://rustcon.ru/)
     * [**RustCon 2026**](https://rustcon.ru/)
 * 2026-12-08 | Dresden, DE | [Rust Dresden](https://github.com/rust-dresden)
@@ -253,24 +313,32 @@ Rusty Events between 2026-12-02 - 2026-12-30 🦀
     * [**Rust Munich 2026 / 4 - Hacking Evening**](https://www.meetup.com/rust-munich/events/317565563/)
 * 2026-12-10 | Copenhagen, DK | [Copenhagen Rust Community](https://www.meetup.com/copenhagen-rust-community/events/)
     * [**Rust Hack Night #13: Advent of Code, sponsored by PROSA**](https://www.meetup.com/copenhagen-rust-community/events/317468202/)
-* 2025-11-13 | Geneva, CH | [Rust Geneva](https://www.posttenebraslab.ch/wiki/events/monthly_meeting/rust_meetup)
+* 2026-12-10 | Geneva, CH | [Rust Geneva](https://www.posttenebraslab.ch/wiki/events/monthly_meeting/rust_meetup)
     * [**Rust Meetup Geneva**](https://www.posttenebraslab.ch/wiki/events/monthly_meeting/rust_meetup)
 * 2026-12-22 | Leipzig, SN, DE | [Rust - Modern Systems Programming in Leipzig](https://www.meetup.com/rust-modern-systems-programming-in-leipzig/events/)
     * [**Topic TBD**](https://www.meetup.com/rust-modern-systems-programming-in-leipzig/events/313816504/)
 
 ### North America
-* 2026-11-28 | Boston, MA, US | [Boston Rust Meetup](https://www.meetup.com/bostonrust)
-    * [**South Station Rust Lunch, Nov 28**](https://www.meetup.com/bostonrust/events/316924412/)
 * 2026-12-03 | Montréal, CA | [Rust Montréal](https://www.meetup.com/rust-montreal)
     * [**December Monthly Social**](https://www.meetup.com/rust-montreal/events/317415310/)
 * 2026-12-04 | New York, NY, US | [Rust NYC](https://www.meetup.com/rust-nyc)
     * [**Rust NYC: The UnConf 2026.**](https://www.meetup.com/rust-nyc/events/317259308/)
 * 2026-12-04 | New York, NY, US | [Women in Rust](https://www.meetup.com/women-in-rust)
     * [**👋Women in Rust x Rust NYC UnConf 2026**](https://www.meetup.com/women-in-rust/events/317383331/)
+* 2026-12-10 | Lehi, UT, US | [Utah Rust](https://www.meetup.com/utah-rust/events/)
+    * [**Three for one Rust talk night!**](https://www.meetup.com/utah-rust/events/317606311/)
 * 2026-12-15 | San Francisco, CA, US | [San Francisco Rust Study Group](https://www.meetup.com/san-francisco-rust-study-group)
     * [**Rust Hacking in Person**](https://www.meetup.com/san-francisco-rust-study-group/events/315783990/)
 * 2026-12-16 | Hybrid (Vancouver, CA) | [Vancouver Rust](https://www.meetup.com/vancouver-rust)
     * [**Rust Study/Hack/Hang-out**](https://www.meetup.com/vancouver-rust/events/315210235/)
+
+### South America
+* 2026-12-12 | Hybrid (San Carlos de Bariloche, AR) | [Oxidar Org](https://luma.com/user/oxidar)
+    * [**Workshop de Embebidos · Bariloche**](https://luma.com/a46vcdf4)
+* 2026-12-12 | Hybrid (Santa Fe, AR) | [Oxidar Org](https://luma.com/user/oxidar)
+    * [**Workshop de Embebidos · Santa Fe**](https://luma.com/s6xjsts6)
+* 2026-12-12 | Hybrid (San Miguel de Tucumán, AR) | [Oxidar Org](https://luma.com/user/oxidar)
+    * [**Workshop de Embebidos · Tucumán**](https://luma.com/6qoek9ub)
 
 If you are running a Rust event please add it to the [calendar] to get
 it mentioned here. Please remember to add a link to the event too.
@@ -285,7 +353,13 @@ Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
 
 # Quote of the Week
 
-<!-- QOTW goes here -->
+> > I read somewhere that even JK Rowling is planning to rewrite the Harry Potter books in Rust.
+>
+> doubt she'd ever get the time-turner scenes past the borrow checker without wrapping the whole third book in unsafe blocks
+
+– [/r/Miguel_Liste answering /u/ksceriath on r/rust](https://www.reddit.com/r/rust/comments/1y77rwn/serious_question/19tamm4eudfr5/)
+
+Thanks to [Maciej Dziardziel](https://users.rust-lang.org/t/twir-quote-of-the-week/328/1852) for the suggestion!
 
 [Please submit quotes and vote for next week!](https://users.rust-lang.org/t/twir-quote-of-the-week/328)
 
