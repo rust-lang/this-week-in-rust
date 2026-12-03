@@ -1,6 +1,6 @@
-Title: This Week in Rust 680
-Number: 680
-Date: 2026-12-02
+Title: This Week in Rust 681
+Number: 681
+Date: 2026-12-09
 Category: This Week in Rust
 
 Hello and welcome to another issue of *This Week in Rust*!
@@ -39,8 +39,6 @@ and just ask the editors to select the category.
 
 ### Official
 
-* [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)
-
 ### Foundation
 
 ### Newsletters
@@ -50,36 +48,17 @@ and just ask the editors to select the category.
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
-* [Introducing Laravel Rust](https://laravel.com/blog/introducing-laravel-for-rust)
-
 ### Observations/Thoughts
 
-* [Eliminating allocations in Rust: from embedded systems to high-throughput servers](https://kerkour.com/rust-eliminating-allocations)
-* [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
-* [Benchmarking GUI Frameworks](https://blog.zortax.de/posts/benchmarking-gui-frameworks)
-* [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
-* [1.1.1.1 is a palindrome](https://cachebag.sh/journal/palindrome/)
-
 ### Rust Walkthroughs
-
-* [How to Eliminate "use xxx::prelude::*"](https://edvong.com/eliminate-prelude-imports/)
-* [Where your stack lives can move a benchmark by 50%](https://heikoseeberger.de/2026-12-01-stack-position/)
-* [Loco 1.3 for Laravel developers](https://dev.to/axvidev/loco-13-for-laravel-developers-sessions-retries-unique-jobs-and-notifications-side-by-side-4686)
-* [video] [Rust API Best Practices](https://youtu.be/M8NT8bw6oCg)
-* [Implementing 128-bit atomics in Cranelift](https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/)
 
 ### Research
 
 ### Miscellaneous
 
-* [How WinHelp files work](https://quin.fyi/posts/how-winhelp-files-work.html)
-* [video] [The Future of Unmanned Systems Is Built on Rust](https://www.youtube.com/watch?v=rRf8lLvQSqk)
-
 ## Crate of the Week
 
-This week's crate is [relativedelta](https://crates.io/crates/relativedelta), a crate for date rules, compatible with [jiff](https://crates.io/crates/jiff) and [time](https://crates.io/crates/time).
-
-Thanks to [Tim Gorm Kaas-Rasmussen Olsen](https://users.rust-lang.org/t/crate-of-the-week/2704/1731) for the self-suggestion!
+<!-- COTW goes here -->
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
@@ -93,25 +72,50 @@ If you are a feature implementer and would like your RFC to appear in this list,
 `call-for-testing` label to your RFC along with a comment providing testing instructions and/or
 guidance on which aspect(s) of the feature need testing.
 
-*No calls for testing were issued this week by
-[Rust](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3Acall-for-testing%20state%3Aopen),
-[Cargo](https://github.com/rust-lang/cargo/issues?q=state%3Aopen%20label%3Acall-for-testing%20state%3Aopen),
-[Rustup](https://github.com/rust-lang/rustup/issues?q=state%3Aopen%20label%3Acall-for-testing%20state%3Aopen) or
-[Rust language RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing%20state%3Aopen).*
+<!-- If there are new CfT items this week, include:
+
+  [Repo Name](Repo URL)
+    * [<Feature name>](<Feature URL>)
+        * [Testing steps](<Testing Steps URL>)
+
+  - and make note in the item so the authors know to remove the `call-for-testing` label:
+This RFC will appear in the **Call for Testing** section of the next issue (#) of This Week in Rust (TWiR).
+You may remove the `call-for-testing` label.  Please feel free to leave the `call-for-testing` label in place if you would like this RFC to appear again in another issue of TWiR.
+
+  - where `Repo Name` and `Repo URL` are one of:
+[Rust](https://github.com/rust-lang/rust/labels/call-for-testing),
+[Rust language RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing),
+[Cargo](https://github.com/rust-lang/cargo/labels/call-for-testing) or
+[Rustup](https://github.com/rust-lang/rustup/labels/call-for-testing)
+
+  - and `Testing steps` points directly to the procedures the item wants users to exercise.
+
+  - For all `Repo Names` with no new CfT items this week: use (removing the repos for which new
+     CfT items did appear, of course)
+
+* *No calls for testing were issued this week by
+  [Rust](https://github.com/rust-lang/rust/labels/call-for-testing),
+  [Rust language RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing),
+  [Cargo](https://github.com/rust-lang/cargo/labels/call-for-testing) or
+  [Rustup](https://github.com/rust-lang/rustup/labels/call-for-testing).*
+-->
 
 [Let us know](https://github.com/rust-lang/this-week-in-rust/issues) if you would like your feature to be tracked as a part of this list.
 
-## Call for Participation; projects and speakers
+### [RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing)
 
-### CFP - Projects
+### [Rust](https://github.com/rust-lang/rust/labels/call-for-testing)
 
-* [Special Update on this section](https://github.com/rust-lang/this-week-in-rust/issues/9074)
+### [Rustup](https://github.com/rust-lang/rustup/labels/call-for-testing)
 
-### CFP - Events
+If you are a feature implementer and would like your RFC to appear on the above list, add the new `call-for-testing`
+label to your RFC along with a comment providing testing instructions and/or guidance on which aspect(s) of the feature
+need testing.
+
+
+## Call for Participation - Events
 
 Are you a new or experienced speaker looking for a place to share something cool? This section highlights events that are being planned and are accepting submissions to join their event as a speaker.
-
-* [**PLRust '27** (First Workshop on Programming Language Exploration into Rust)](https://2027.programmingconference.org/home/plrust-2027), co-located with ‹Programming› '27 | 2026-12-14 AoE (Talk proposal deadline) | Kyoto, Japan | 2027-03-15
 
 <!-- CFPs go here, use this format: * [**event name**](URL to CFP)| Date CFP closes in YYYY-MM-DD | city,state,country | Date of event in YYYY-MM-DD -->
 <!-- or if none - *No Calls for papers or presentations were submitted this week.* -->
@@ -120,121 +124,27 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ## Updates from the Rust Project
 
-667 pull requests were [merged in the last week][merged]
-
-[merged]: https://github.com/search?q=is%3Apr+org%3Arust-lang+is%3Amerged+merged%3A2026-11-24..2026-12-01
-
-#### Compiler
-* [do not lint `drop_bounds`, `dyn_drop`, `trivial_bounds` and const param names on items from external macros](https://github.com/rust-lang/rust/pull/166634)
-* [do not lint `non_camel_case_types`, `unused_parens`, `unused_braces` and `unused_qualifications` on items from external macros](https://github.com/rust-lang/rust/pull/166682)
-* [few perf tweaks and cleanups in `simplify_cfg`](https://github.com/rust-lang/rust/pull/166720)
-* [GPU offload: generic kernels in a lib](https://github.com/rust-lang/rust/pull/166061)
-* [perf: improve looking up previously scanned items in dead-code](https://github.com/rust-lang/rust/pull/166264)
-* [perf: remove cache in `TypeRelating`](https://github.com/rust-lang/rust/pull/166454)
-* [rustc-lint: avoid allocation and Ident reconstruction in `find_duplicated_parameters`](https://github.com/rust-lang/rust/pull/166492)
-* [store MIR statements in ThinVec](https://github.com/rust-lang/rust/pull/166759)
-
-#### Library
-* [core: constify the unstable `copy_from_str`](https://github.com/rust-lang/rust/pull/166488)
-* [implement `OpenOptions::nofollow`](https://github.com/rust-lang/rust/pull/166355)
-* [implement `Result::is_ok_or` and `Result::is_err_or`](https://github.com/rust-lang/rust/pull/166741)
-* [optimize `ArrayWindows::nth`](https://github.com/rust-lang/rust/pull/166663)
-* [perf: remove an unnecessary allocation from `char_iter.collect::<String>()`](https://github.com/rust-lang/rust/pull/166729)
-* [remove `Box::into_boxed_slice`](https://github.com/rust-lang/rust/pull/166556)
-* [share retain implementation between Vec and VecDeque](https://github.com/rust-lang/rust/pull/164252)
-* [time: add `Duration` extractors for units larger than second](https://github.com/rust-lang/rust/pull/165624)
-
-#### Cargo
-* [clean: Don't double count hardlinks when actually cleaning](https://github.com/rust-lang/cargo/pull/17805)
-* [git: check out with CLI via `-Zgit=checkout`](https://github.com/rust-lang/cargo/pull/17813)
-* [git: run gc in foreground to avoid race](https://github.com/rust-lang/cargo/pull/17818)
-* [profiles: line-tables-only on nightly only](https://github.com/rust-lang/cargo/pull/17797)
-* [script: Skip a UTF-8 BOM before parsing the frontmatter](https://github.com/rust-lang/cargo/pull/17806)
-* [drop support for old `build-dir` layout](https://github.com/rust-lang/cargo/pull/17827)
-* [config: delegate `Definition` origin to `Origin` and precedence to `Scope`](https://github.com/rust-lang/cargo/pull/17822)
-* [enable rustc's terminal-url on nightly](https://github.com/rust-lang/cargo/pull/17772)
-* [stop uplifting rlibs](https://github.com/rust-lang/cargo/pull/17715)
-
-#### Rustdoc
-* [fix `impl MyTrait for !` syntax highlighting](https://github.com/rust-lang/rust/pull/166538)
-* [use source snippet to render `include_*` literals](https://github.com/rust-lang/rust/pull/166414)
-
-#### Clippy
-* [`needless_bool`: don't lint when there is a cfg attribute](https://github.com/rust-lang/rust-clippy/pull/18147)
-* [`non_zero_suggestions`: don't lint non-`From::from` calls](https://github.com/rust-lang/rust-clippy/pull/18144)
-* [fix `inline_trait_bounds` giving a faulty suggestion](https://github.com/rust-lang/rust-clippy/pull/18133)
-* [move all lint module declarations to be before use and other module declarations](https://github.com/rust-lang/rust-clippy/pull/18134)
-
-#### Rust-Analyzer
-* [don't force-capture locals of `ref` async closure params](https://github.com/rust-lang/rust-analyzer/pull/23739)
-* [handle integer width and signedness correctly in consteval intrinsics](https://github.com/rust-lang/rust-analyzer/pull/23680)
-* [handle non-UTF-8 files consistently](https://github.com/rust-lang/rust-analyzer/pull/23716)
-* [normalize line endings during `VFS::set_file_contents`](https://github.com/rust-lang/rust-analyzer/pull/23332)
-* [hir-expand: improve missing proc-macro expander errors](https://github.com/rust-lang/rust-analyzer/pull/23726)
+<!-- Rust updates go here -->
 
 ### Rust Compiler Performance Triage
 
-This week, we go back to benchmarking `full` debug-info rather than `line-tables-only` to restore benchmark coverage,
-causing a massive regression that reverts the identical improvement from last week.
-
-Other than this it is a relatively quiet week, with some great improvements landing and no significant regressions.
-Some of the improvements were by removing two no longer useful caches, sharing debuginfo for inlined functions,
-and new early returns in the next trait solver.
-
-Triage done by **@JonathanBrouwer**.
-Revision range: [5debe6a1..b2238fc4](https://perf.rust-lang.org/?start=5debe6a1244452beced762385f88a51857a915fc&end=b2238fc4e6a5d91a6199868df5c3b75694832bd6&absolute=false&stat=instructions%3Au)
-
-**Summary**:
-
-| (instructions:u)                   | mean  | range           | count |
-|:----------------------------------:|:-----:|:---------------:|:-----:|
-| Regressions ❌ <br /> (primary)    | 11.6% | [0.2%, 59.7%]   | 59    |
-| Regressions ❌ <br /> (secondary)  | 9.9%  | [0.2%, 30.6%]   | 47    |
-| Improvements ✅ <br /> (primary)   | -0.7% | [-3.3%, -0.1%]  | 135   |
-| Improvements ✅ <br /> (secondary) | -1.9% | [-76.8%, -0.1%] | 168   |
-| All ❌✅ (primary)                 | 3.0%  | [-3.3%, 59.7%]  | 194   |
-
-
-1 Regression, 13 Improvements, 14 Mixed; 5 of them in rollups
-210 artifact comparisons made in total
-
-[Full report here](https://github.com/rust-lang/rustc-perf/blob/8324e06b6df77580833c61fb05caf849c42ada83/triage/2026/2026-11-30.md)
-
 <!-- Perf results go here -->
 
-### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/main)
+### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
 
 Changes to Rust follow the Rust [RFC (request for comments) process](https://github.com/rust-lang/rfcs#rust-rfcs). These
 are the RFCs that were approved for implementation this week:
 
-* [Link to the crates.io tracking issue](https://github.com/rust-lang/rfcs/pull/4036)
-* [RFC for limited crates.io self-service version deletion](https://github.com/rust-lang/rfcs/pull/4015)
-* [RFC: Registry withholding](https://github.com/rust-lang/rfcs/pull/4016)
+<!-- Use either
+* [Item title](Item URL)
+  - or
+* *No RFCs were approved this week.*
+-->
 
 ### Final Comment Period
 
 Every week, [the team](https://www.rust-lang.org/team.html) announces the 'final comment period' for RFCs and key PRs
 which are reaching a decision. Express your opinions now.
-
-#### Tracking Issues & PRs
-
-##### [Rust](https://github.com/rust-lang/rust/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen)
-* [Use lld by default on loongarch64-unknown-linux-gnu on all channels](https://github.com/rust-lang/rust/pull/166499)
-* [Fix known alias liveness issues](https://github.com/rust-lang/rust/pull/161154)
-* [std: stabilize windows_unix_domain_sockets](https://github.com/rust-lang/rust/pull/165089)
-* [Add Clone, PartialEq and Eq to FromUtf16Error to match FromUtf8Error](https://github.com/rust-lang/rust/pull/165054)
-* [emit fake reads for indexing after every bounds-check](https://github.com/rust-lang/rust/pull/161857)
-
-##### [Compiler Team](https://github.com/rust-lang/compiler-team/issues?q=label%3Amajor-change%20label%3Afinal-comment-period%20state%3Aopen) [(MCPs only)](https://forge.rust-lang.org/compiler/mcp.html)
-* [Change the return type of `Ty::kind` from `&TyKind` to `TyKind`](https://github.com/rust-lang/compiler-team/issues/1051)
-
-*No Items entered Final Comment Period this week for
-[Rust RFCs](https://github.com/rust-lang/rfcs/issues?q=state%3Aopen%20label%3Afinal-comment-period%20state%3Aopen),
-[Cargo](https://github.com/rust-lang/cargo/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen),
-[Language Team](https://github.com/rust-lang/lang-team/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen),
-[Language Reference](https://github.com/rust-lang/reference/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen) or
-[Unsafe Code Guidelines](https://github.com/rust-lang/unsafe-code-guidelines/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen).*
-Let us know if you would like your PRs, Tracking Issues or RFCs to be tracked as a part of this list.
 
 #### Tracking Issues & PRs
 <!-- Either remove the group from the "No Items Entered Final Comment Period this week for" section
@@ -261,13 +171,22 @@ Let us know if you would like your PRs, Tracking Issues or RFCs to be tracked as
 Let us know if you would like your PRs, Tracking Issues or RFCs to be tracked as a part of this list.
 -->
 
-### [New and Updated RFCs](https://github.com/rust-lang/rfcs/pulls)
-* [Fix typo in RFC 2094 reborrow constraints](https://github.com/rust-lang/rfcs/pull/4033)
-* [Compiler-supported objects based on oop_rs](https://github.com/rust-lang/rfcs/pull/4034)
+#### [New and Updated RFCs](https://github.com/rust-lang/rfcs/pulls)
+<!-- Use either
+* [Item title](Item URL)
+  - for new items, or
+* [updated] [Item title](Item URL)
+  - for updated items, or
+* *No New or Updated RFCs were created this week.*
+-->
+
+<!-- Sample commit message
+Update CFT, FCP, MCP and RFC sections for TWiR-xxx
+-->
 
 ## Upcoming Events
 
-Rusty Events between 2026-12-02 - 2026-12-30 🦀
+Rusty Events between 2026-12-09 - 2027-01-06 🦀
 
 ### Virtual
 * 2026-12-02 | Virtual (Cardiff, GB) | [Rust and C++ Cardiff](https://www.meetup.com/rust-and-c-plus-plus-in-cardiff/events/)
@@ -368,13 +287,7 @@ Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
 
 # Quote of the Week
 
-> > I read somewhere that even JK Rowling is planning to rewrite the Harry Potter books in Rust.
->
-> doubt she'd ever get the time-turner scenes past the borrow checker without wrapping the whole third book in unsafe blocks
-
-– [/r/Miguel_Liste answering /u/ksceriath on r/rust](https://www.reddit.com/r/rust/comments/1y77rwn/serious_question/19tamm4eudfr5/)
-
-Thanks to [Maciej Dziardziel](https://users.rust-lang.org/t/twir-quote-of-the-week/328/1852) for the suggestion!
+<!-- QOTW goes here -->
 
 [Please submit quotes and vote for next week!](https://users.rust-lang.org/t/twir-quote-of-the-week/328)
 
