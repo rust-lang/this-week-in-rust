@@ -39,6 +39,8 @@ and just ask the editors to select the category.
 
 ### Official
 
+* [Announcing Rust 1.100.1](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)
+
 ### Foundation
 
 ### Newsletters
@@ -48,8 +50,12 @@ and just ask the editors to select the category.
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
+* [Introducing Laravel Rust](https://laravel.com/blog/introducing-laravel-for-rust)
+
 ### Observations/Thoughts
 
+* [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+* [Benchmarking GUI Frameworks](https://blog.zortax.de/posts/benchmarking-gui-frameworks)
 * [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
 
 ### Rust Walkthroughs
@@ -62,6 +68,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Research
 
 ### Miscellaneous
+
+* [How WinHelp files work](https://quin.fyi/posts/how-winhelp-files-work.html)
+* [video] [The Future of Unmanned Systems Is Built on Rust](https://www.youtube.com/watch?v=rRf8lLvQSqk)
 
 ## Crate of the Week
 
