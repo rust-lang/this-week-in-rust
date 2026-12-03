@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Getting a keystroke on screen in one frame](https://johnright.github.io/posts/nvright-under-the-hood/)
 
 ### Rust Walkthroughs
 
