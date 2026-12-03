@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 * [Try incoherent traits on stable Rust today with Context-Generic Programming (CGP)](https://contextgeneric.dev/blog/incoherent-rust-today/)
+* [1.1.1.1 is a palindrome](https://cachebag.sh/journal/palindrome/)
 
 ### Rust Walkthroughs
 
