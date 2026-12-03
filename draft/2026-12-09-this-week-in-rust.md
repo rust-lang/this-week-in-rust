@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Fresher: How I built an open-source Mac cleaner in Rust and TypeScript with Claude](https://medium.com/@gooddev.sergey/fresher-how-i-built-an-open-source-mac-cleaner-in-rust-and-typescript-with-claude-bb88d73cea52)
+
 ### Rust Walkthroughs
 
 ### Research
