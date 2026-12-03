@@ -57,6 +57,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [How to Eliminate "use xxx::prelude::*"](https://edvong.com/eliminate-prelude-imports/)
 * [Where your stack lives can move a benchmark by 50%](https://heikoseeberger.de/2026-12-01-stack-position/)
 * [Loco 1.3 for Laravel developers](https://dev.to/axvidev/loco-13-for-laravel-developers-sessions-retries-unique-jobs-and-notifications-side-by-side-4686)
+* [Implementing 128-bit atomics in Cranelift](https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/)
 
 ### Research
 
