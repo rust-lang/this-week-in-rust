@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Introducing MonkQL: the stock-research language your AI agent writes](https://monk.trade/blog/introducing-monkql)
+
 ### Rust Walkthroughs
 
 ### Research
