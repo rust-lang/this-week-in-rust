@@ -56,6 +56,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Miscellaneous
 
+* [Four packages for Laravel Rust](https://axvi.dev/blog/four-packages-for-laravel-rust)
+
 ## Crate of the Week
 
 <!-- COTW goes here -->
