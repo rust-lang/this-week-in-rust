@@ -191,6 +191,32 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ### Rust Compiler Performance Triage
 
+This week, we go back to benchmarking `full` debug-info rather than `line-tables-only` to restore benchmark coverage,
+causing a massive regression that reverts the identical improvement from last week.
+
+Other than this it is a relatively quiet week, with some great improvements landing and no significant regressions.
+Some of the improvements were by removing two no longer useful caches, sharing debuginfo for inlined functions,
+and new early returns in the next trait solver.
+
+Triage done by **@JonathanBrouwer**.
+Revision range: [5debe6a1..b2238fc4](https://perf.rust-lang.org/?start=5debe6a1244452beced762385f88a51857a915fc&end=b2238fc4e6a5d91a6199868df5c3b75694832bd6&absolute=false&stat=instructions%3Au)
+
+**Summary**:
+
+| (instructions:u)                   | mean  | range           | count |
+|:----------------------------------:|:-----:|:---------------:|:-----:|
+| Regressions ❌ <br /> (primary)    | 11.6% | [0.2%, 59.7%]   | 59    |
+| Regressions ❌ <br /> (secondary)  | 9.9%  | [0.2%, 30.6%]   | 47    |
+| Improvements ✅ <br /> (primary)   | -0.7% | [-3.3%, -0.1%]  | 135   |
+| Improvements ✅ <br /> (secondary) | -1.9% | [-76.8%, -0.1%] | 168   |
+| All ❌✅ (primary)                 | 3.0%  | [-3.3%, 59.7%]  | 194   |
+
+
+1 Regression, 13 Improvements, 14 Mixed; 5 of them in rollups
+210 artifact comparisons made in total
+
+[Full report here](https://github.com/rust-lang/rustc-perf/blob/8324e06b6df77580833c61fb05caf849c42ada83/triage/2026/2026-11-30.md)
+
 <!-- Perf results go here -->
 
 ### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
