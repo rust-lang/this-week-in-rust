@@ -64,7 +64,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ## Crate of the Week
 
-<!-- COTW goes here -->
+This week's crate is [relativedelta](https://crates.io/crates/relativedelta), a crate for date rules, compatible with [jiff](https://crates.io/crates/jiff) and [time](https://crates.io/crates/time).
+
+Thanks to [Tim Gorm Kaas-Rasmussen Olsen](https://users.rust-lang.org/t/crate-of-the-week/2704/1731) for the self-suggestion!
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
@@ -118,7 +120,6 @@ If you are a feature implementer and would like your RFC to appear on the above 
 label to your RFC along with a comment providing testing instructions and/or guidance on which aspect(s) of the feature
 need testing.
 
-
 ## Call for Participation; projects and speakers
 
 ### CFP - Projects
@@ -136,7 +137,57 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ## Updates from the Rust Project
 
-<!-- Rust updates go here -->
+667 pull requests were [merged in the last week][merged]
+
+[merged]: https://github.com/search?q=is%3Apr+org%3Arust-lang+is%3Amerged+merged%3A2026-11-24..2026-12-01
+
+#### Compiler
+* [do not lint `drop_bounds`, `dyn_drop`, `trivial_bounds` and const param names on items from external macros](https://github.com/rust-lang/rust/pull/166634)
+* [do not lint `non_camel_case_types`, `unused_parens`, `unused_braces` and `unused_qualifications` on items from external macros](https://github.com/rust-lang/rust/pull/166682)
+* [few perf tweaks and cleanups in `simplify_cfg`](https://github.com/rust-lang/rust/pull/166720)
+* [GPU offload: generic kernels in a lib](https://github.com/rust-lang/rust/pull/166061)
+* [perf: improve looking up previously scanned items in dead-code](https://github.com/rust-lang/rust/pull/166264)
+* [perf: remove cache in `TypeRelating`](https://github.com/rust-lang/rust/pull/166454)
+* [rustc-lint: avoid allocation and Ident reconstruction in `find_duplicated_parameters`](https://github.com/rust-lang/rust/pull/166492)
+* [store MIR statements in ThinVec](https://github.com/rust-lang/rust/pull/166759)
+
+#### Library
+* [core: constify the unstable `copy_from_str`](https://github.com/rust-lang/rust/pull/166488)
+* [implement `OpenOptions::nofollow`](https://github.com/rust-lang/rust/pull/166355)
+* [implement `Result::is_ok_or` and `Result::is_err_or`](https://github.com/rust-lang/rust/pull/166741)
+* [optimize `ArrayWindows::nth`](https://github.com/rust-lang/rust/pull/166663)
+* [perf: remove an unnecessary allocation from `char_iter.collect::<String>()`](https://github.com/rust-lang/rust/pull/166729)
+* [remove `Box::into_boxed_slice`](https://github.com/rust-lang/rust/pull/166556)
+* [share retain implementation between Vec and VecDeque](https://github.com/rust-lang/rust/pull/164252)
+* [time: add `Duration` extractors for units larger than second](https://github.com/rust-lang/rust/pull/165624)
+
+#### Cargo
+* [clean: Don't double count hardlinks when actually cleaning](https://github.com/rust-lang/cargo/pull/17805)
+* [git: check out with CLI via `-Zgit=checkout`](https://github.com/rust-lang/cargo/pull/17813)
+* [git: run gc in foreground to avoid race](https://github.com/rust-lang/cargo/pull/17818)
+* [profiles: line-tables-only on nightly only](https://github.com/rust-lang/cargo/pull/17797)
+* [script: Skip a UTF-8 BOM before parsing the frontmatter](https://github.com/rust-lang/cargo/pull/17806)
+* [drop support for old `build-dir` layout](https://github.com/rust-lang/cargo/pull/17827)
+* [config: delegate `Definition` origin to `Origin` and precedence to `Scope`](https://github.com/rust-lang/cargo/pull/17822)
+* [enable rustc's terminal-url on nightly](https://github.com/rust-lang/cargo/pull/17772)
+* [stop uplifting rlibs](https://github.com/rust-lang/cargo/pull/17715)
+
+#### Rustdoc
+* [fix `impl MyTrait for !` syntax highlighting](https://github.com/rust-lang/rust/pull/166538)
+* [use source snippet to render `include_*` literals](https://github.com/rust-lang/rust/pull/166414)
+
+#### Clippy
+* [`needless_bool`: don't lint when there is a cfg attribute](https://github.com/rust-lang/rust-clippy/pull/18147)
+* [`non_zero_suggestions`: don't lint non-`From::from` calls](https://github.com/rust-lang/rust-clippy/pull/18144)
+* [fix `inline_trait_bounds` giving a faulty suggestion](https://github.com/rust-lang/rust-clippy/pull/18133)
+* [move all lint module declarations to be before use and other module declarations](https://github.com/rust-lang/rust-clippy/pull/18134)
+
+#### Rust-Analyzer
+* [don't force-capture locals of `ref` async closure params](https://github.com/rust-lang/rust-analyzer/pull/23739)
+* [handle integer width and signedness correctly in consteval intrinsics](https://github.com/rust-lang/rust-analyzer/pull/23680)
+* [handle non-UTF-8 files consistently](https://github.com/rust-lang/rust-analyzer/pull/23716)
+* [normalize line endings during `VFS::set_file_contents`](https://github.com/rust-lang/rust-analyzer/pull/23332)
+* [hir-expand: improve missing proc-macro expander errors](https://github.com/rust-lang/rust-analyzer/pull/23726)
 
 ### Rust Compiler Performance Triage
 
@@ -315,7 +366,13 @@ Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
 
 # Quote of the Week
 
-<!-- QOTW goes here -->
+> > I read somewhere that even JK Rowling is planning to rewrite the Harry Potter books in Rust.
+>
+> doubt she'd ever get the time-turner scenes past the borrow checker without wrapping the whole third book in unsafe blocks
+
+– [/r/Miguel_Liste answering /u/ksceriath on r/rust](https://www.reddit.com/r/rust/comments/1y77rwn/serious_question/19tamm4eudfr5/)
+
+Thanks to [Maciej Dziardziel](https://users.rust-lang.org/t/twir-quote-of-the-week/328/1852) for the suggestion!
 
 [Please submit quotes and vote for next week!](https://users.rust-lang.org/t/twir-quote-of-the-week/328)
 
