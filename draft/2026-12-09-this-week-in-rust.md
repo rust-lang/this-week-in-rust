@@ -238,7 +238,7 @@ Rusty Events between 2026-12-09 - 2027-01-06 🦀
 * 2026-12-02 | Köln, DE | [Rust Cologne](https://www.meetup.com/rust-cologne-bonn/events/)
     * [**Rust in December: Streaming Glühwein**](https://www.meetup.com/rustcologne/events/317564826/)
 * 2026-12-03 | Oxford, GB | [Oxford ACCU/Rust Meetup.](https://www.meetup.com/oxford-rust-meetup-group/events/)
-    * [**Don't Just Unwrap Them: Navigating Result<Gift, Grinch>**](https://www.meetup.com/oxford-rust-meetup-group/events/317578580/)
+    * [**Don't Just Unwrap Them: Navigating `Result<Gift, Grinch>`**](https://www.meetup.com/oxford-rust-meetup-group/events/317578580/)
 * 2026-12-04 | Hybrid (Moscow, RU) | [RustCon RU](https://rustcon.ru/)
     * [**RustCon 2026**](https://rustcon.ru/)
 * 2026-12-08 | Dresden, DE | [Rust Dresden](https://github.com/rust-dresden)
