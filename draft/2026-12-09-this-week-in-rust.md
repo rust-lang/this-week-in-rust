@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Muxflow is now 100% native GPUI](https://galvered.com/blog/muxflow-gpui-migration/)
+
 ### Rust Walkthroughs
 
 ### Research
