@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Anvil-1: Running a 3.3B VLA Robot Policy in Real Time on an 8 GB Jetson in Rust and CUDA](https://aryanlikestocode.com/writings/anvil-1)
+
 ### Rust Walkthroughs
 
 ### Research
