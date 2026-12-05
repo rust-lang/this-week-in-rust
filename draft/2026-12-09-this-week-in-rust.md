@@ -42,6 +42,7 @@ and just ask the editors to select the category.
 ### Foundation
 
 ### Newsletters
+* [The Embedded Rustacean Issue #86](https://www.theembeddedrustacean.com/p/the-embedded-rustacean-issue-86)
 
 ### Project/Tooling Updates
 
