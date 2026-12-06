@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Building a Speech Recognizer from Scratch in Rust](https://github.com/Ghvstcode/speech-recognizer-from-scratch)
+
 ### Research
 
 ### Miscellaneous
