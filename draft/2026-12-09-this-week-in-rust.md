@@ -56,6 +56,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Miscellaneous
 
+* [Why We Built a Bare-Minimum Agent Kernel](https://sikemux.com/blog/bare-minimum-agent-kernel)
+
 ## Crate of the Week
 
 <!-- COTW goes here -->
