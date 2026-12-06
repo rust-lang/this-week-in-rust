@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Caph vs nginx: 6 reverse proxies benchmarked](https://nexaaly.com/blog/six-reverse-proxies/)
+
 ### Rust Walkthroughs
 
 ### Research
