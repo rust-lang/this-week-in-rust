@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+[Why are you making me use traits?](https://hemomorphic.alexblood.net/posts/why-are-you-making-me-use-traits/)
 
 ### Rust Walkthroughs
 
