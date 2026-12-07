@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Stop Optimizing Only Milliseconds per Call: Cutting Multi-Step AI Browser Tasks from 7 Turns / 39s to 1 Turn / 7s in 1.51 MiB of Zero-Tokio Rust](https://wasabihu.github.io/blog/posts/sessfork-cutting-agent-turns-and-parallel-scout-en/)
+
 ### Rust Walkthroughs
 
 ### Research
