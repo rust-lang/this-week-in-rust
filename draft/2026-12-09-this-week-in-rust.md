@@ -40,18 +40,32 @@ and just ask the editors to select the category.
 ### Official
 
 ### Foundation
+* [Rust, Post-Quantum Cryptography, and You](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/)
+* [End of Year Rewind: RustConf 2026](https://rustfoundation.org/media/end-of-year-rewind-rustconf-2026/)
 
 ### Newsletters
-
+* [The Embedded Rustacean Issue #86](https://www.theembeddedrustacean.com/p/the-embedded-rustacean-issue-86)
+* [This Month in Rust OSDev: November 2026 | Rust OSDev](https://rust-osdev.com/this-month/2026-11/)
 ### Project/Tooling Updates
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
-
+* [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
+* [A Month Of Rust](https://tylerhillery.com/blog/a-month-of-rust/)
+* [100+ Rust Statistics for 2027: Adoption, Jobs, and Trends](https://serokell.io/blog/100-rust-statistics-for-2027-adoption-jobs-and-trends)
+* [If you use Tokio, you should override the default allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/)
+* [We Started Moving Our Busiest Endpoints to Laravel Rust](https://talivio.com/blog/we-started-moving-hot-paths-to-laravel-rust)
+* [Rewriting Shopify’s Storefront Renderer in Rust (2026) - Shopify](https://shopify.engineering/rust)
+* [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
+* [video] [What's next for Rust's type system - lcnr | EuroRust 2026](https://www.youtube.com/watch?v=KwaHjopoDzo)
+* [video] [Lessons from building a background task processing library](https://www.youtube.com/watch?v=4y9G15hIFTw)
+* [video] [Inside Cloud Hypervisor: From KVM to a Running VM](https://www.youtube.com/watch?v=LykYE2HaRnI)
 ### Rust Walkthroughs
-
+* [Handling Business Errors in Rust](https://blog.dolczyk.rocks/blogs/handling-business-errors-in-rust/)
+* [Writing unsafe Rust](https://andygauge.github.io/2026/12/07/writing-unsafe-rust.html)
+* [Embedded Rust from Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html)
 ### Research
 
 ### Miscellaneous
