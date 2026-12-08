@@ -56,6 +56,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Miscellaneous
 
+* [Interactive Rust Quiz Trainer: 120+ Questions with Explanations](https://eagle2000.space/en/rust-quiz/)
+
 ## Crate of the Week
 
 <!-- COTW goes here -->
