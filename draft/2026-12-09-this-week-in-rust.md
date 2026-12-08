@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Don't chop your bits off with Rust](https://bitfieldconsulting.com/posts/chop-bits-off)
+
 ### Research
 
 ### Miscellaneous
