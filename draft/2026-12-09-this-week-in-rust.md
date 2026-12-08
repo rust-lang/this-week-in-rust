@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Single-Build Mutant Schemata and Lock-Free Reach Bitsets in Stable Rust](https://turbolet85.github.io/turtles/blog/single-build-mutant-schemata/)
+
 ### Research
 
 ### Miscellaneous
