@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Fork Off: fixing an old Tarpaulin bug](https://www.reddit.com/r/rust/comments/1yf7ajm/fork_off_fixing_an_old_tarpaulin_bug/)
+
 ### Rust Walkthroughs
 
 ### Research
