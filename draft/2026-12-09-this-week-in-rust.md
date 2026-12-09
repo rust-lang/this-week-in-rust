@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 ### Rust Walkthroughs
+* [video] [series] [Build a Wallet API in Rust — Part 9: Safe Money Transfers with Transactions](https://youtu.be/_rgANGT5mQI)
 
 ### Research
 
