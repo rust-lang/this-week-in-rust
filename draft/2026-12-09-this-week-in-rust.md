@@ -58,7 +58,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ## Crate of the Week
 
-<!-- COTW goes here -->
+This week's crate is [rateguard](https://github.com/donmiro/rateguard), a fast distributed rate limiter.
+
+Thanks to [Vladimir Konov​]https://users.rust-lang.org/t/crate-of-the-week/2704/1735) for the self-suggestion!
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
@@ -112,7 +114,6 @@ If you are a feature implementer and would like your RFC to appear on the above 
 label to your RFC along with a comment providing testing instructions and/or guidance on which aspect(s) of the feature
 need testing.
 
-
 ## Call for Participation - Events
 
 Are you a new or experienced speaker looking for a place to share something cool? This section highlights events that are being planned and are accepting submissions to join their event as a speaker.
@@ -124,7 +125,74 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ## Updates from the Rust Project
 
-<!-- Rust updates go here -->
+641 pull requests were [merged in the last week][merged]
+
+[merged]: https://github.com/search?q=is%3Apr+org%3Arust-lang+is%3Amerged+merged%3A2026-12-01..2026-12-08
+
+#### Compiler
+* [add `Wrap` MIR projection](https://github.com/rust-lang/rust/pull/166666)
+* [check for no bound vars earlier to skip some work to anonymize](https://github.com/rust-lang/rust/pull/166934)
+* [check privacy in anon const bodies](https://github.com/rust-lang/rust/pull/166791)
+* [debuginfo: Optimize MSVC `enum` visualizer](https://github.com/rust-lang/rust/pull/166015)
+* [offload: handle ABI-ignored arguments in kernel lowering](https://github.com/rust-lang/rust/pull/166970)
+* [offload: support launch in lib](https://github.com/rust-lang/rust/pull/166576)
+* [optimize `fold_list`/`try_fold_list`](https://github.com/rust-lang/rust/pull/166972)
+* [perf: inline hottest bits of `InferCtxt::shallow_resolve`](https://github.com/rust-lang/rust/pull/167007)
+* [perf: remove cache in `Marker`](https://github.com/rust-lang/rust/pull/166610)
+* [reject Reborrow impls on types with &'static mut fields](https://github.com/rust-lang/rust/pull/165006)
+* [remove the SVH from the working directory name](https://github.com/rust-lang/rust/pull/167025)
+* [shrink `collect_and_apply`](https://github.com/rust-lang/rust/pull/167027)
+* [stabilize `-Znext-solver=globally`](https://github.com/rust-lang/rust/pull/164209)
+* [support leak check for new style region constraint](https://github.com/rust-lang/rust/pull/164350)
+* [`trait_selection`: Restore type-op solver constraints](https://github.com/rust-lang/rust/pull/163936)
+
+#### Library
+* [add `FileExt::set_nonblocking` and `OpenOptionsExt::nonblocking`](https://github.com/rust-lang/rust/pull/166774)
+* [expose the lower bound of multibyte characters](https://github.com/rust-lang/rust/pull/166694)
+* [fast-path integral formatting without padding or prefixes](https://github.com/rust-lang/rust/pull/166692)
+* [fix `Cycle::size_hint` for clones that differ from the original](https://github.com/rust-lang/rust/pull/166593)
+* [fix interaction between `io::copy` and `Seek` on `Take`](https://github.com/rust-lang/rust/pull/167059)
+* [make `Instant` a signed `Duration` on all platforms](https://github.com/rust-lang/rust/pull/158368)
+* [optimize `Layout::repeat_packed`](https://github.com/rust-lang/rust/pull/166896)
+* [optimize `PathKind::extend`](https://github.com/rust-lang/rust/pull/166964)
+* [widen `isize` to a signed type in `carrying_mul_add` fallback](https://github.com/rust-lang/rust/pull/166861)
+
+#### Cargo
+* [`timings`: stabilize `-Zmem-stats`](https://github.com/rust-lang/cargo/pull/17826)
+* [`compile`: On Mac, hardlink artifacts instead of copy](https://github.com/rust-lang/cargo/pull/17847)
+* [add jemalloc feature to use jemalloc as cargo's memory allocator](https://github.com/rust-lang/cargo/pull/17851)
+* [add support for build-dir artifact duplication](https://github.com/rust-lang/cargo/pull/17512)
+* [replace git2 oid](https://github.com/rust-lang/cargo/pull/17848)
+* [take unit locks for build script units](https://github.com/rust-lang/cargo/pull/17835)
+
+#### Rustdoc
+* [correctly concatenate parts of the doctests to not break the line offset](https://github.com/rust-lang/rust/pull/166873)
+* [improve display of tuples in rendered HTML](https://github.com/rust-lang/rust/pull/167113)
+
+#### Rustfmt
+* [fix incorrect whitespace modifications to non-rust code blocks](https://github.com/rust-lang/rustfmt/pull/6615)
+* [fix wrong arg to cargo version](https://github.com/rust-lang/rustfmt/pull/7289)
+* [fix: don't collapse `StructRest::Base` with `ast::ExprKind::Range(None, _, _)`](https://github.com/rust-lang/rustfmt/pull/7299)
+* [lint: run rustfmt for line in test](https://github.com/rust-lang/rustfmt/pull/7286)
+* [properly gate style edition 2027 config value](https://github.com/rust-lang/rustfmt/pull/7271)
+
+#### Clippy
+* [`absolute_paths`: do not lint paths in nested `UseTree`s](https://github.com/rust-lang/rust-clippy/pull/18164)
+* [`unused_async_trait_impl`: don't lint inherent methods](https://github.com/rust-lang/rust-clippy/pull/17970)
+* [`vec_init_then_push`: don't suggest `mut` in the assignment form](https://github.com/rust-lang/rust-clippy/pull/18192)
+* [add an option to ignore single line closures for `implicit_return`](https://github.com/rust-lang/rust-clippy/pull/18050)
+* [fix `default_numeric_fallback` for named `enum` variant fields](https://github.com/rust-lang/rust-clippy/pull/18177)
+* [fix `just_underscores_and_digits` lint attribute handling](https://github.com/rust-lang/rust-clippy/pull/17852)
+
+#### Rust-Analyzer
+* [avoid panic in struct/tuple assists when macro expands usage twice](https://github.com/rust-lang/rust-analyzer/pull/22586)
+* [do not exclude non-visible sub items](https://github.com/rust-lang/rust-analyzer/pull/23692)
+* [don't offer `unwrap_type_to_generic_arg` on trait references](https://github.com/rust-lang/rust-analyzer/pull/23774)
+* [fix event loop panic due to library files](https://github.com/rust-lang/rust-analyzer/pull/23728)
+* [fix Find All References on private functions in `include!` files](https://github.com/rust-lang/rust-analyzer/pull/23790)
+* [resolve path to skip traits in `unwrap_type_to_generic_arg`](https://github.com/rust-lang/rust-analyzer/pull/23775)
+* [macros: port to syn 3 and synstructure 0.14](https://github.com/rust-lang/rust-analyzer/pull/23760)
+* [show outdated toolchain message as a non-modal notification](https://github.com/rust-lang/rust-analyzer/pull/23627)
 
 ### Rust Compiler Performance Triage
 
@@ -287,7 +355,11 @@ Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
 
 # Quote of the Week
 
-<!-- QOTW goes here -->
+> IEEE-754's authors must have heard French mathematicians say "zero is both positive and negative" and concluded there must be two zeros.'
+
+– [Tomek Czajka on rust-users](https://users.rust-lang.org/t/why-does-is-positive-for-a-integer-return-false-for-0/143785/23)
+
+Thanks to [Jonas Fassbender](https://users.rust-lang.org/t/twir-quote-of-the-week/328/1855) for the suggestion!
 
 [Please submit quotes and vote for next week!](https://users.rust-lang.org/t/twir-quote-of-the-week/328)
 
