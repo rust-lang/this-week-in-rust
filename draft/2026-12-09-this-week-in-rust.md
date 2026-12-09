@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Replacing seven containers with one Rust binary](https://cetra.sh/blog/replacing-seven-containers-with-one-rust-binary/)
+
 ### Rust Walkthroughs
 
 ### Research
