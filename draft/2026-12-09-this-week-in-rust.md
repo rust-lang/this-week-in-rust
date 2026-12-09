@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Rust in production: from embedded systems to the cloud](https://kerkour.com/rust-in-production-2026)
 
 ### Rust Walkthroughs
 
