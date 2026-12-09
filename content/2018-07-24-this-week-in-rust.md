@@ -17,7 +17,7 @@ If you find any errors in this week's issue, [please submit a PR](https://github
 ## News & Blog Posts
 
 * 🎈🎉 [Announcing Rust 1.27.2](https://blog.rust-lang.org/2018/07/20/Rust-1.27.2.html). 🎉🎈
-* [Futures 0.3.0-alpha.1 is released with support for async/await](https://rust-lang-nursery.github.io/futures-rs/blog/2018/07/19/futures-0.3.0-alpha.1.html).
+* [Futures 0.3.0-alpha.1 is released with support for async/await](https://rust-lang.github.io/futures-rs/blog/2018/07/19/futures-0.3.0-alpha.1.html).
 * [Game studio Ready At Dawn switching to Rust for all new development](https://twitter.com/AndreaPessino/status/1021532074153394176).
 * [Multi-line search is coming to ripgrep](https://twitter.com/burntsushi5/status/1018995044861272064).
 * [Wayland-rs 0.21: Pure rust implementation](https://smithay.github.io/wayland-rs-v-0-21.html).
