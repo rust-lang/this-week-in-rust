@@ -43,6 +43,8 @@ and just ask the editors to select the category.
 
 ### Newsletters
 
+* [The Embedded Rustacean Issue #86](https://www.theembeddedrustacean.com/p/the-embedded-rustacean-issue-86)
+
 ### Project/Tooling Updates
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
@@ -50,11 +52,22 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Rust in production: from embedded systems to the cloud](https://kerkour.com/rust-in-production-2026)
+* [A Year of Apache DataSketches in Rust](https://www.tisonkun.io/posts/datasketches-rust/)
+* [Fork Off: fixing an old Tarpaulin bug](https://xd009642.github.io/2026/12/07/fork-off-fixing-an-old-tarpaulin-bug/)
+
 ### Rust Walkthroughs
+
+* [Opt-in at the type level](https://heikoseeberger.de/2026-12-08-opt-in-at-the-type-level/)
+* [Don't chop your bits off with Rust](https://bitfieldconsulting.com/posts/chop-bits-off)
+* [Reading the MacBook accelerometer from Rust, without root or a permission prompt](https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce)
+* [video] [series] [Build a Wallet API in Rust — Part 9: Safe Money Transfers with Transactions](https://www.youtube.com/watch?v=_rgANGT5mQI)
 
 ### Research
 
 ### Miscellaneous
+
+* [Interactive Rust Quiz Trainer: 120+ Questions with Explanations](https://eagle2000.space/en/rust-quiz/)
 
 ## Crate of the Week
 
