@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [A Year of Apache DataSketches in Rust](https://www.tisonkun.io/posts/datasketches-rust/)
+
 ### Rust Walkthroughs
 
 ### Research
