@@ -233,6 +233,8 @@ Rusty Events between 2026-12-16 - 2027-01-13 🦀
     * [**December 2026 Rustacean Meetup**](https://hasgeek.com/rustbangalore/december-2026-rustacean-meetup/)
 * 2026-12-12 | Shah Alam, MY | [Rust Malaysia Meetup](https://discord.gg/Uz88bnZA3B)
     * [**Year End Hack (Rust Meetup December 2026)**](https://forms.gle/2WPUZC3RVLXh21zP9)
+* 2026-12-12 | Shanghai, CN | [Kong Inc.](https://www.konghq.com/)
+    * [**Rust x AI Meetup by Kong Inc.**](https://mp.weixin.qq.com/s/Gy-UaMqPrfnlaZOI_vbrwg)
 
 ### Europe
 * 2026-12-10 | Copenhagen, DK | [Copenhagen Rust Community](https://www.meetup.com/copenhagen-rust-community)
