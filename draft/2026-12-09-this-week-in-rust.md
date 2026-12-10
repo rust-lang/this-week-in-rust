@@ -143,7 +143,33 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ### Rust Compiler Performance Triage
 
-<!-- Perf results go here -->
+This week we changed our benchmarks to default to the next trait solver, which recently started its
+final road to stabilization. This hid a few actual improvements, the largest one coming from
+[#166972](https://github.com/rust-lang/rust/pull/166972).
+
+Note that the performance of the next trait solver, which is heading towards stabilization, is worse
+than the performance of the old solver in some cases, and better in others. In the recent months, a lot
+of performance work has landed that has improved the performance of *both* solvers, which partially
+skews the results. We expect that once the next solver is stabilized, it will unblock us to improve its performance
+further, also by removing the implementation of the old trait solver.
+
+Triage done by **@kobzol**.
+Revision range: [b2238fc4..1a70eb84](https://perf.rust-lang.org/?start=b2238fc4e6a5d91a6199868df5c3b75694832bd6&end=1a70eb840fb8121ed6a80998b2c2d229a4db001a&absolute=false&stat=instructions%3Au)
+
+**Summary**:
+
+| (instructions:u)                   | mean   | range            | count |
+|:----------------------------------:|:------:|:----------------:|:-----:|
+| Regressions ❌ <br /> (primary)    | 9.5%   | [0.2%, 118.7%]   | 290   |
+| Regressions ❌ <br /> (secondary)  | 6.7%   | [0.2%, 77.8%]    | 283   |
+| Improvements ✅ <br /> (primary)   | -3.9%  | [-13.8%, -0.3%]  | 25    |
+| Improvements ✅ <br /> (secondary) | -12.8% | [-80.6%, -0.1%]  | 47    |
+| All ❌✅ (primary)                 | 8.4%   | [-13.8%, 118.7%] | 315   |
+
+4 Regressions, 10 Improvements, 18 Mixed; 2 of them in rollups
+195 artifact comparisons made in total
+
+[Full report here](https://github.com/rust-lang/rustc-perf/blob/b95c89de4ed2910438685ebf8da9672d8557d937/triage/2026/2026-12-07.md).
 
 ### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
 
