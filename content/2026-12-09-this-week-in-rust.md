@@ -46,6 +46,9 @@ and just ask the editors to select the category.
 * [This Month in Rust OSDev: November 2026 | Rust OSDev](https://rust-osdev.com/this-month/2026-11/)
 
 ### Observations/Thoughts
+* [Rust in production: from embedded systems to the cloud](https://kerkour.com/rust-in-production-2026)
+* [A Year of Apache DataSketches in Rust](https://www.tisonkun.io/posts/datasketches-rust/)
+* [Fork Off: fixing an old Tarpaulin bug](https://xd009642.github.io/2026/12/07/fork-off-fixing-an-old-tarpaulin-bug/)
 * [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
 * [A Month Of Rust](https://tylerhillery.com/blog/a-month-of-rust/)
 * [100+ Rust Statistics for 2027: Adoption, Jobs, and Trends](https://serokell.io/blog/100-rust-statistics-for-2027-adoption-jobs-and-trends)
@@ -56,20 +59,14 @@ and just ask the editors to select the category.
 * [video] [What's next for Rust's type system - lcnr | EuroRust 2026](https://www.youtube.com/watch?v=KwaHjopoDzo)
 * [video] [Lessons from building a background task processing library](https://www.youtube.com/watch?v=4y9G15hIFTw)
 * [video] [Inside Cloud Hypervisor: From KVM to a Running VM](https://www.youtube.com/watch?v=LykYE2HaRnI)
+
 ### Rust Walkthroughs
+
 * [Handling Business Errors in Rust](https://blog.dolczyk.rocks/blogs/handling-business-errors-in-rust/)
 * [Writing unsafe Rust](https://andygauge.github.io/2026/12/07/writing-unsafe-rust.html)
 * [Embedded Rust from Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html)
-
-* [Rust in production: from embedded systems to the cloud](https://kerkour.com/rust-in-production-2026)
-* [A Year of Apache DataSketches in Rust](https://www.tisonkun.io/posts/datasketches-rust/)
-* [Fork Off: fixing an old Tarpaulin bug](https://xd009642.github.io/2026/12/07/fork-off-fixing-an-old-tarpaulin-bug/)
-
-### Rust Walkthroughs
-
 * [Opt-in at the type level](https://heikoseeberger.de/2026-12-08-opt-in-at-the-type-level/)
 * [Don't chop your bits off with Rust](https://bitfieldconsulting.com/posts/chop-bits-off)
-* [Handling Business Errors in Rust](https://blog.dolczyk.rocks/blogs/handling-business-errors-in-rust/)
 * [Why are you making me use traits?](https://hemomorphic.alexblood.net/posts/why-are-you-making-me-use-traits/)
 * [Reading the MacBook accelerometer from Rust, without root or a permission prompt](https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce)
 * [video] [series] [Build a Wallet API in Rust — Part 9: Safe Money Transfers with Transactions](https://www.youtube.com/watch?v=_rgANGT5mQI)
