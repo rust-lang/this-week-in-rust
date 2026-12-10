@@ -37,8 +37,6 @@ and just ask the editors to select the category.
 
 -->
 
-### Official
-
 ### Foundation
 * [Rust, Post-Quantum Cryptography, and You](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/)
 * [End of Year Rewind: RustConf 2026](https://rustfoundation.org/media/end-of-year-rewind-rustconf-2026/)
@@ -46,11 +44,6 @@ and just ask the editors to select the category.
 ### Newsletters
 * [The Embedded Rustacean Issue #86](https://www.theembeddedrustacean.com/p/the-embedded-rustacean-issue-86)
 * [This Month in Rust OSDev: November 2026 | Rust OSDev](https://rust-osdev.com/this-month/2026-11/)
-
-### Project/Tooling Updates
-
-<!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
-See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
 * [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
@@ -80,8 +73,6 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [Why are you making me use traits?](https://hemomorphic.alexblood.net/posts/why-are-you-making-me-use-traits/)
 * [Reading the MacBook accelerometer from Rust, without root or a permission prompt](https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce)
 * [video] [series] [Build a Wallet API in Rust — Part 9: Safe Money Transfers with Transactions](https://www.youtube.com/watch?v=_rgANGT5mQI)
-
-### Research
 
 ### Miscellaneous
 
@@ -386,7 +377,7 @@ Email the [Rust Community Team][community] for access.
 
 ## Jobs
 
-Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
+Please see the latest [Who's Hiring thread on r/rust](https://www.reddit.com/r/rust/comments/1xzlbqp/official_rrust_whos_hiring_thread_for_jobseekers/)
 
 # Quote of the Week
 
@@ -414,4 +405,4 @@ This Week in Rust is edited by:
 
 *Email list hosting is sponsored by [The Rust Foundation](https://foundation.rust-lang.org/)*
 
-<small>[Discuss on r/rust](REDDIT_LINK_HERE)</small>
+<small>[Discuss on r/rust](https://www.reddit.com/r/rust/comments/1yh8uro/this_week_in_rust_681)</small>
