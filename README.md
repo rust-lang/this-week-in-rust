@@ -19,6 +19,7 @@ license](http://mit-license.org/).
 * [bnchi](https://github.com/bnchi)
 * [KannanPalani57](https://github.com/KannanPalani57)
 * [tzilist](https://github.com/tzilist)
+* [alex-semenyuk](https://github.com/alex-semenyuk)
 
 ## Language Reviewers
 
