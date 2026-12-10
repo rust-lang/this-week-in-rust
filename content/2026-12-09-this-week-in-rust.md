@@ -211,11 +211,6 @@ Revision range: [b2238fc4..1a70eb84](https://perf.rust-lang.org/?start=b2238fc4e
 
 [Full report here](https://github.com/rust-lang/rustc-perf/blob/b95c89de4ed2910438685ebf8da9672d8557d937/triage/2026/2026-12-07.md).
 
-### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
-
-Changes to Rust follow the Rust [RFC (request for comments) process](https://github.com/rust-lang/rfcs#rust-rfcs). These
-are the RFCs that were approved for implementation this week:
-
 <!-- Use either
 * [Item title](Item URL)
   - or
