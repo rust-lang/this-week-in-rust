@@ -79,7 +79,7 @@ and just ask the editors to select the category.
 
 This week's crate is [rateguard](https://github.com/donmiro/rateguard), a fast distributed rate limiter.
 
-Thanks to [Vladimir Konov​]https://users.rust-lang.org/t/crate-of-the-week/2704/1735) for the self-suggestion!
+Thanks to [Vladimir Konov​](https://users.rust-lang.org/t/crate-of-the-week/2704/1735) for the self-suggestion!
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
