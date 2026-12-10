@@ -46,6 +46,7 @@ and just ask the editors to select the category.
 ### Newsletters
 * [The Embedded Rustacean Issue #86](https://www.theembeddedrustacean.com/p/the-embedded-rustacean-issue-86)
 * [This Month in Rust OSDev: November 2026 | Rust OSDev](https://rust-osdev.com/this-month/2026-11/)
+
 ### Project/Tooling Updates
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
@@ -66,9 +67,25 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [Handling Business Errors in Rust](https://blog.dolczyk.rocks/blogs/handling-business-errors-in-rust/)
 * [Writing unsafe Rust](https://andygauge.github.io/2026/12/07/writing-unsafe-rust.html)
 * [Embedded Rust from Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html)
+
+* [Rust in production: from embedded systems to the cloud](https://kerkour.com/rust-in-production-2026)
+* [A Year of Apache DataSketches in Rust](https://www.tisonkun.io/posts/datasketches-rust/)
+* [Fork Off: fixing an old Tarpaulin bug](https://xd009642.github.io/2026/12/07/fork-off-fixing-an-old-tarpaulin-bug/)
+
+### Rust Walkthroughs
+
+* [Opt-in at the type level](https://heikoseeberger.de/2026-12-08-opt-in-at-the-type-level/)
+* [Don't chop your bits off with Rust](https://bitfieldconsulting.com/posts/chop-bits-off)
+* [Handling Business Errors in Rust](https://blog.dolczyk.rocks/blogs/handling-business-errors-in-rust/)
+* [Why are you making me use traits?](https://hemomorphic.alexblood.net/posts/why-are-you-making-me-use-traits/)
+* [Reading the MacBook accelerometer from Rust, without root or a permission prompt](https://dev.to/nothink_5df5c6106cd93acbd/reading-the-macbook-accelerometer-from-rust-without-root-or-a-permission-prompt-cce)
+* [video] [series] [Build a Wallet API in Rust — Part 9: Safe Money Transfers with Transactions](https://www.youtube.com/watch?v=_rgANGT5mQI)
+
 ### Research
 
 ### Miscellaneous
+
+* [Interactive Rust Quiz Trainer: 120+ Questions with Explanations](https://eagle2000.space/en/rust-quiz/)
 
 ## Crate of the Week
 
@@ -263,6 +280,8 @@ Rusty Events between 2026-12-09 - 2027-01-06 🦀
     * [**Rust Hack Night #13: Advent of Code, sponsored by PROSA**](https://www.meetup.com/copenhagen-rust-community/events/317468202/)
 * 2026-12-10 | Geneva, CH | [Rust Geneva](https://www.posttenebraslab.ch/wiki/events/monthly_meeting/rust_meetup)
     * [**Rust Meetup Geneva**](https://www.posttenebraslab.ch/wiki/events/monthly_meeting/rust_meetup)
+* 2026-12-17 | Bergen, NO | [Rust Bergen](https://www.meetup.com/bergen-rust-new-technology/events/)
+    * [**Rust & AI: Show and Tell**](https://www.meetup.com/bergen-rust-new-technology/events/317552826/)
 * 2026-12-22 | Leipzig, SN, DE | [Rust - Modern Systems Programming in Leipzig](https://www.meetup.com/rust-modern-systems-programming-in-leipzig/events/)
     * [**Topic TBD**](https://www.meetup.com/rust-modern-systems-programming-in-leipzig/events/313816504/)
 
