@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Introducing webscour: A Keyless, 4-Dependency Web Search CLI in Rust ($0/1k Queries)](https://dev.to/furblood344324/introducing-webscour-a-keyless-4-dependency-web-search-cli-in-rust-01k-queries-37fd)
+
 ### Research
 
 ### Miscellaneous
