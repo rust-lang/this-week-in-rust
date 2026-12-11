@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Making Anchor's rustc Wrapper Work with Argfiles](https://amit4abhay.hashnode.dev/making-anchor-s-rustc-wrapper-work-with-argfiles)
 
 ### Rust Walkthroughs
 
