@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Building a Clean-Room Lidgren.Network Gen3 UDP Transport (Sans-I/O) in Pure Rust](https://dev.to/mitron01/building-a-clean-room-lidgrennetwork-gen3-udp-transport-sans-io-in-pure-rust-37mp)
 
 ### Rust Walkthroughs
 
