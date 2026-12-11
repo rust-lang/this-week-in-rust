@@ -53,7 +53,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Rust Walkthroughs
 
 ### Research
-
+https://x.com/HarmonicMath/status/2130376873591079272?s=20
 ### Miscellaneous
 
 ## Crate of the Week
