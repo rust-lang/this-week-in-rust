@@ -184,6 +184,42 @@ Let us know if you would like your PRs, Tracking Issues or RFCs to be tracked as
 Update CFT, FCP, MCP and RFC sections for TWiR-xxx
 -->
 
+### Project Goals
+
+Project Goals are a way to make changes in Rust. You commit to doing the work and providing regular updates and we'll help match you up with reviewers, experts in the area and possibly even sponsors. Do you have an idea you'd like to pursue, but don't know where to start? [Propose a new goal](https://goals.rust-lang.org/how_to/propose_a_goal.html) or [talk to us on Zulip](https://rust-lang.zulipchat.com/#narrow/channel/478266-goals.2Fmeta) and we'll help you out!
+
+#### Accepted
+
+* [Reflect from Wasm](https://goals.rust-lang.org/2026/reflect-from-wasm.html)
+* [Extend reflection for custom code analysis](https://goals.rust-lang.org/2026/extend-reflection-for-code-analysis.html)
+* [Modeling downstream registry divergence](https://goals.rust-lang.org/2026/modeling-downstream-registry-divergence.html)
+
+#### Proposed
+
+* [Add a goal for managing the Goals program](https://github.com/rust-lang/goals/pull/889)
+
+#### Recently Updated
+
+* [Architectural groundwork for expansion-time evaluation](https://github.com/rust-lang/goals/issues/620#issuecomment-7588800926)
+* [Async statemachine optimisation](https://github.com/rust-lang/goals/issues/623#issuecomment-7309664179)
+* [BorrowSanitizer](https://github.com/rust-lang/goals/issues/624#issuecomment-7320210396)
+* [build-std](https://github.com/rust-lang/goals/issues/274#issuecomment-7386541021)
+* [Continue resolving `cargo-semver-checks` blockers for merging into cargo](https://github.com/rust-lang/goals/issues/104#issuecomment-7364406095)
+* [crates.io hardening against supply chain attacks](https://github.com/rust-lang/goals/issues/816#issuecomment-7320022394)
+* [Dictionary Passing Style Experiment](https://github.com/rust-lang/goals/issues/630#issuecomment-7387615321)
+* [End-to-End Executable Rust Specification](https://github.com/rust-lang/goals/issues/749#issuecomment-7387546200)
+* [Full Const Generics](https://github.com/rust-lang/goals/issues/100#issuecomment-7418509406)
+* [Immobile types and guaranteed destructors](https://github.com/rust-lang/goals/issues/635#issuecomment-7418169362)
+* [Implement Verifiable Mirroring Prototype](https://github.com/rust-lang/goals/issues/637#issuecomment-7403625005)
+* [min type reflection](https://github.com/rust-lang/goals/issues/406#issuecomment-7393374694)
+* [Next-Gen Region Constraints](https://github.com/rust-lang/goals/issues/621#issuecomment-7418930294)
+* [Prepare TAIT + RTN for stabilization](https://github.com/rust-lang/goals/issues/646#issuecomment-7381337579)
+* [Promoting Parallel Front End](https://github.com/rust-lang/goals/issues/121#issuecomment-7346513239)
+* [Simplify the simpleinfra IaC setup](https://github.com/rust-lang/goals/issues/820#issuecomment-7351229081)
+* [Stabilize the next-generation trait solver](https://github.com/rust-lang/goals/issues/113#issuecomment-7418124493)
+
+Goal owners: want to see your goal listed here? Write an update \o/.
+
 ## Upcoming Events
 
 Rusty Events between 2026-12-16 - 2027-01-13 🦀
