@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 ### Rust Walkthroughs
+* [A Framework for Simple, Isolated, Dynamic FFI in Rust](https://dev.to/miruji/chillffi-a-simple-framework-for-isolated-dynamic-ffi-in-rust-8mb)
 
 ### Research
 
