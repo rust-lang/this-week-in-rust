@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [How I run six coding agents: screenshot diffs, a coordinator bot, and a 30-minute kill switch](https://pontia.dev/blog/parallel-coding-agents-solo-rust-ts-monorepo)
 
 ### Rust Walkthroughs
 
