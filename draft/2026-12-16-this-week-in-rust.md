@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 ### Rust Walkthroughs
+* [An Extra 40 ms on Every Wi-Fi Request: iOS Nagle Meets Linux Delayed ACK](https://derrors.github.io/iphone-control/en/blog/linux-wifi-tcp-quickack)
 
 ### Research
 
