@@ -52,6 +52,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 * [An Extra 40 ms on Every Wi-Fi Request: iOS Nagle Meets Linux Delayed ACK](https://derrors.github.io/iphone-control/en/blog/linux-wifi-tcp-quickack)
+* [video] [More actors with Tokio by Rafael Bachmann](https://www.youtube.com/watch?v=8yyt0HkpNJk)
 
 ### Research
 
