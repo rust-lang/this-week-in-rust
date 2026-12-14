@@ -55,6 +55,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Research
 
 ### Miscellaneous
+* [Dots on Die: Measuring & Optimizing on CPU computes](https://pker.xyz/posts/simpleDots)
 
 ## Crate of the Week
 
