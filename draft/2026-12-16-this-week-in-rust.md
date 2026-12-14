@@ -43,6 +43,8 @@ and just ask the editors to select the category.
 
 ### Newsletters
 
+* [Rust Trends Issue 89 - Rust Rewrites Got Cheap. Proving Them Didn't](https://rust-trends.com/newsletter/rust-rewrites-got-cheap-proving-them-didnt/)
+
 ### Project/Tooling Updates
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
