@@ -55,6 +55,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Research
 
 ### Miscellaneous
+* [Test your embedded code on real hardware via github actions](https://hilshare.github.io/)
 
 ## Crate of the Week
 
