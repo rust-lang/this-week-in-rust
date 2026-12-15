@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Replacing flume made our actor mailboxes faster](https://heikoseeberger.de/2026-12-14-replacing-flume/)
+
 ### Research
 
 ### Miscellaneous
