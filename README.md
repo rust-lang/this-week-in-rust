@@ -46,7 +46,9 @@ To propose content for inclusion in the next newsletter (found in the `drafts/`
 folder), create a new [Pull Request](https://github.com/rust-lang/this-week-in-rust/pulls) updating the relevant section in the 
 draft.
 
-Alternately, tweet us [@thisweekinrust](https://twitter.com/thisweekinrust).
+Alternately, tag us at
+[@thisweekinrust.bsky.social](https://bsky.app/profile/thisweekinrust.bsky.social) on Bluesky or
+[@ThisWeekinRust](https://mastodon.social/@thisweekinrust) on mastodon.social.
 
 ## What do we look for when considering whether to include something in This Week in Rust?
 
