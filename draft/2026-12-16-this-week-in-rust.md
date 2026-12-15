@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [How we built a single-binary Rust server that passes all 7 official Temporal SDKs](https://tryflux.dev/blog/single-binary-rust-temporal-server)
 
 ### Rust Walkthroughs
 
