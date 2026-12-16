@@ -96,45 +96,13 @@ If you are a feature implementer and would like your RFC to appear in this list,
 `call-for-testing` label to your RFC along with a comment providing testing instructions and/or
 guidance on which aspect(s) of the feature need testing.
 
-<!-- If there are new CfT items this week, include:
-
-  [Repo Name](Repo URL)
-    * [<Feature name>](<Feature URL>)
-        * [Testing steps](<Testing Steps URL>)
-
-  - and make note in the item so the authors know to remove the `call-for-testing` label:
-This RFC will appear in the **Call for Testing** section of the next issue (#) of This Week in Rust (TWiR).
-You may remove the `call-for-testing` label.  Please feel free to leave the `call-for-testing` label in place if you would like this RFC to appear again in another issue of TWiR.
-
-  - where `Repo Name` and `Repo URL` are one of:
-[Rust](https://github.com/rust-lang/rust/labels/call-for-testing),
-[Rust language RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing),
-[Cargo](https://github.com/rust-lang/cargo/labels/call-for-testing) or
-[Rustup](https://github.com/rust-lang/rustup/labels/call-for-testing)
-
-  - and `Testing steps` points directly to the procedures the item wants users to exercise.
-
-  - For all `Repo Names` with no new CfT items this week: use (removing the repos for which new
-     CfT items did appear, of course)
-
-* *No calls for testing were issued this week by
-  [Rust](https://github.com/rust-lang/rust/labels/call-for-testing),
-  [Rust language RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing),
-  [Cargo](https://github.com/rust-lang/cargo/labels/call-for-testing) or
-  [Rustup](https://github.com/rust-lang/rustup/labels/call-for-testing).*
--->
+*No calls for testing were issued this week by
+[Rust](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3Acall-for-testing%20state%3Aopen),
+[Cargo](https://github.com/rust-lang/cargo/issues?q=state%3Aopen%20label%3Acall-for-testing%20state%3Aopen),
+[Rustup](https://github.com/rust-lang/rustup/issues?q=state%3Aopen%20label%3Acall-for-testing%20state%3Aopen) or
+[Rust language RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing%20state%3Aopen).*
 
 [Let us know](https://github.com/rust-lang/this-week-in-rust/issues) if you would like your feature to be tracked as a part of this list.
-
-### [RFCs](https://github.com/rust-lang/rfcs/issues?q=label%3Acall-for-testing)
-
-### [Rust](https://github.com/rust-lang/rust/labels/call-for-testing)
-
-### [Rustup](https://github.com/rust-lang/rustup/labels/call-for-testing)
-
-If you are a feature implementer and would like your RFC to appear on the above list, add the new `call-for-testing`
-label to your RFC along with a comment providing testing instructions and/or guidance on which aspect(s) of the feature
-need testing.
 
 ## Call for Participation - Events
 
@@ -207,16 +175,12 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 <!-- Perf results go here -->
 
-### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
+### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/main)
 
 Changes to Rust follow the Rust [RFC (request for comments) process](https://github.com/rust-lang/rfcs#rust-rfcs). These
 are the RFCs that were approved for implementation this week:
 
-<!-- Use either
-* [Item title](Item URL)
-  - or
-* *No RFCs were approved this week.*
--->
+* [ci: Resolve most `zizmor` findings as of `zizmor@1.32.0`](https://github.com/rust-lang/rfcs/pull/4031)
 
 ### Final Comment Period
 
@@ -224,42 +188,56 @@ Every week, [the team](https://www.rust-lang.org/team.html) announces the 'final
 which are reaching a decision. Express your opinions now.
 
 #### Tracking Issues & PRs
-<!-- Either remove the group from the "No Items Entered Final Comment Period this week for" section
-     and add the item(s) which entered Final comment period:
-##### [Group](Group URL)
-* [Item title](Item URL)
-  - for `disposition-merge` `final-comment-period` items, or
-* [disposition: postpone]
-  - for `disposition-postpone` `final-comment-period` items, or
-* [disposition: close]
-  - for `disposition-close` `final-comment-period` items,
-* [disposition: unspecified]
-  - when `disposition` is unspecified or ensure the group is a part of the
-     "No Items Entered Final Comment Period this week for" section
+
+##### [Rust](https://github.com/rust-lang/rust/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen)
+* [implement PartialEq<VecDeque<U>> for Vec<T>, &[T], &mut [T], [T; N], &[T; N] and &mut [T; N]](https://github.com/rust-lang/rust/pull/163753)
+* [Register wf obligation for closure's return type](https://github.com/rust-lang/rust/pull/163365)
+* [`JoinHandle::is_finished`: check if the thread has exited on Windows](https://github.com/rust-lang/rust/pull/167412)
+* [JoinHandle: mention that is_finished does not account for TLS destructors](https://github.com/rust-lang/rust/pull/167397)
+* [preserve alias-bound proof source when candidate merging is ambiguous](https://github.com/rust-lang/rust/pull/166614)
+* [Guarantee that the global allocator never unwinds](https://github.com/rust-lang/rust/pull/164200)
+* [Fix where clause parsing of type aliases & const items](https://github.com/rust-lang/rust/pull/165256)
+* [std: Map `ENOPROTOOPT` and `WSAENOPROTOOPT` to `Unsupported` rather than `Uncategorized`](https://github.com/rust-lang/rust/pull/167295)
+* [Tracking Issue for `OnceCell/Lock::get_mut_or_init`](https://github.com/rust-lang/rust/issues/121641)
+* [fmt: Implement `Debug` for `Formatter`](https://github.com/rust-lang/rust/pull/166245)
+* [rustdoc: Simplify tabs handling in "settings" popover](https://github.com/rust-lang/rust/pull/165714)
+* [Document that SocketAddrV6 flowinfo is OS-dependent](https://github.com/rust-lang/rust/pull/166789)
+* [Fix Command::spawn, Command::status, and Command::exec returning InvalidInput error when env with interior nul byte was added and then removed/cleared out](https://github.com/rust-lang/rust/pull/165447)
+* [Stabilize feature `unix_kill_process_group`](https://github.com/rust-lang/rust/pull/166442)
+* [stabilize `Box::new_uninit_in` and `Box::new_zeroed_in`](https://github.com/rust-lang/rust/pull/166148)
+* [std: map Haiku's B_UNSUPPORTED to ErrorKind::Unsupported](https://github.com/rust-lang/rust/pull/166184)
+
+##### [Rust RFCs](https://github.com/rust-lang/rfcs/issues?q=state%3Aopen%20label%3Afinal-comment-period%20state%3Aopen)
+* [Security team charter](https://github.com/rust-lang/rfcs/pull/4032)
+
+##### [Cargo](https://github.com/rust-lang/cargo/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen)
+* [fix(install)!: `install.root` is now always config relative](https://github.com/rust-lang/cargo/pull/17784)
+* [fix(config)!: Don't merge alias between layers](https://github.com/rust-lang/cargo/pull/17844)
+* [feat: stabilize `-Cembed-metadata=no` as rlib default behavior](https://github.com/rust-lang/cargo/pull/17533)
+* [min-publish-age: 1 yanked crate stales all unrelated crates](https://github.com/rust-lang/cargo/issues/17858)
+
+##### [Compiler Team](https://github.com/rust-lang/compiler-team/issues?q=label%3Amajor-change%20label%3Afinal-comment-period%20state%3Aopen) [(MCPs only)](https://forge.rust-lang.org/compiler/mcp.html)
+* [Add `-Z daemon` to keep rustc running as a daemon for incremental](https://github.com/rust-lang/compiler-team/issues/1059)
+* [Compilation mode that collects everything from the executable crate](https://github.com/rust-lang/compiler-team/issues/1058)
+* [Demote `i586-unknown-linux-{gnu,musl}` from tier 2 to tier 3](https://github.com/rust-lang/compiler-team/issues/1054)
+* [Remove extra pointer indirection from `#[linkage]` extern static](https://github.com/rust-lang/compiler-team/issues/1057)
+* [AST constructors](https://github.com/rust-lang/compiler-team/issues/1056)
+* [Add `-Zunstable-target-features` and require it to pass unstable features in `-Ctarget-feature`](https://github.com/rust-lang/compiler-team/issues/1055)
+
 *No Items entered Final Comment Period this week for
-  [Rust RFCs](https://github.com/rust-lang/rfcs/labels/final-comment-period),
-  [Cargo](https://github.com/rust-lang/cargo/issues?q=is%3Aopen+label%3Afinal-comment-period+sort%3Aupdated-desc),
-  [Compiler Team](https://github.com/rust-lang/compiler-team/issues?q=label%3Amajor-change%20%20label%3Afinal-comment-period) [(MCPs only)](https://forge.rust-lang.org/compiler/mcp.html),
-  [Language Team](https://github.com/rust-lang/lang-team/issues?q=is%3Aopen+label%3Afinal-comment-period+sort%3Aupdated-desc+),
-  [Language Reference](https://github.com/rust-lang/reference/issues?q=is%3Aopen+label%3Afinal-comment-period+sort%3Aupdated-desc),
-  [Leadership Council](https://github.com/rust-lang/leadership-council/issues?q=state%3Aopen%20label%3Afinal-comment-period) or
-  [Unsafe Code Guidelines](https://github.com/rust-lang/unsafe-code-guidelines/issues?q=is%3Aopen+label%3Afinal-comment-period+sort%3Aupdated-desc).*
-
+[Language Team](https://github.com/rust-lang/lang-team/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen),
+[Language Reference](https://github.com/rust-lang/reference/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen),
+[Leadership Council](https://github.com/rust-lang/leadership-council/issues?q=state%3Aopen%20label%3Afinal-comment-period%20state%3Aopen) or
+[Unsafe Code Guidelines](https://github.com/rust-lang/unsafe-code-guidelines/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen).*
 Let us know if you would like your PRs, Tracking Issues or RFCs to be tracked as a part of this list.
--->
 
-#### [New and Updated RFCs](https://github.com/rust-lang/rfcs/pulls)
-<!-- Use either
-* [Item title](Item URL)
-  - for new items, or
-* [updated] [Item title](Item URL)
-  - for updated items, or
-* *No New or Updated RFCs were created this week.*
--->
-
-<!-- Sample commit message
-Update CFT, FCP, MCP and RFC sections for TWiR-xxx
--->
+### [New and Updated RFCs](https://github.com/rust-lang/rfcs/pulls)
+* [RFC: Signed registry index](https://github.com/rust-lang/rfcs/pull/4041)
+* [RFC: TUF (The Update Framework) Context](https://github.com/rust-lang/rfcs/pull/4038)
+* [RFC: TUF Repository](https://github.com/rust-lang/rfcs/pull/4039)
+* [RFC: TUF channel manifests](https://github.com/rust-lang/rfcs/pull/4042)
+* [RFC: Merkle tree registry index](https://github.com/rust-lang/rfcs/pull/4040)
+* [RFC: TUF for rustup](https://github.com/rust-lang/rfcs/pull/4043)
 
 ### Project Goals
 
