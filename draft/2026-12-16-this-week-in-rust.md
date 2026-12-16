@@ -80,7 +80,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ## Crate of the Week
 
-<!-- COTW goes here -->
+This week's crate is [ferridriver](https://github.com/salamaashoush/ferridriver), a Rust implementation of the Playwright browser automation API.
+
+Thanks to [Salama Ashoush](https://users.rust-lang.org/t/crate-of-the-week/2704/1738) for the self-suggestion!
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
@@ -134,7 +136,6 @@ If you are a feature implementer and would like your RFC to appear on the above 
 label to your RFC along with a comment providing testing instructions and/or guidance on which aspect(s) of the feature
 need testing.
 
-
 ## Call for Participation - Events
 
 Are you a new or experienced speaker looking for a place to share something cool? This section highlights events that are being planned and are accepting submissions to join their event as a speaker.
@@ -146,7 +147,61 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ## Updates from the Rust Project
 
-<!-- Rust updates go here -->
+630 pull requests were [merged in the last week][merged]
+
+[merged]: https://github.com/search?q=is%3Apr+org%3Arust-lang+is%3Amerged+merged%3A2026-12-08..2026-12-15
+
+#### Compiler
+* [add syntax for temporary re-scoping operators](https://github.com/rust-lang/rust/pull/166450)
+* [borrowck: use `mir_def_id` instead of `hir_id.owner.def_id` for `typeck` in mutability errors](https://github.com/rust-lang/rust/pull/167028)
+* [disallow visibility on item-level const blocks](https://github.com/rust-lang/rust/pull/167046)
+* [MIR move elimination (1/6): MIR preparation](https://github.com/rust-lang/rust/pull/163335)
+* [suggest `const impl` instead of `impl const` in E0379](https://github.com/rust-lang/rust/pull/167508)
+* [suggest `else if` for `elseif`, `elsif` and `elif`](https://github.com/rust-lang/rust/pull/167098)
+
+#### Library
+* [deprecate 'fast' floating point primitive intrinsics](https://github.com/rust-lang/rust/pull/167290)
+* [drop the allocator in `Arc::into_inner` when other strong refs remain](https://github.com/rust-lang/rust/pull/167427)
+* [std: stabilize `windows_unix_domain_sockets`](https://github.com/rust-lang/rust/pull/165089)
+
+#### Cargo
+* [add `availability` field to the index schema](https://github.com/rust-lang/cargo/pull/17871)
+* [account for symlinks when trimming paths](https://github.com/rust-lang/cargo/pull/17882)
+* [avoid toutoc bug when duplicating objects](https://github.com/rust-lang/cargo/pull/17906)
+* [`builtin-dep`: Add Builtin Source and synthetic builtin packages](https://github.com/rust-lang/cargo/pull/17888)
+* [`cli`: Add --debug CLI flag](https://github.com/rust-lang/cargo/pull/17830)
+* [`config`: enable `flatten_help` for `cargo config`](https://github.com/rust-lang/cargo/pull/17909)
+* [git cli resolve ref](https://github.com/rust-lang/cargo/pull/17881)
+* [`http`: remove SSL version cap for Windows](https://github.com/rust-lang/cargo/pull/17868)
+* [output the status progress bar using a single write](https://github.com/rust-lang/cargo/pull/17717)
+* [prevent direct tool recursion](https://github.com/rust-lang/cargo/pull/17645)
+* [`resolver`: consider availability during resolution](https://github.com/rust-lang/cargo/pull/17883)
+* [`yank`: warn when no newer version is available](https://github.com/rust-lang/cargo/pull/17879)
+
+#### Rustdoc
+* [don't add extern imports to `inlined_foreigns` unless they're inlined](https://github.com/rust-lang/rust/pull/167553)
+* [merge `SharedContext` into `Context`](https://github.com/rust-lang/rust/pull/167207)
+* [render unsafe fields in HTML](https://github.com/rust-lang/rust/pull/167022)
+* [use the correct item name when inlining docs with `::{self}`](https://github.com/rust-lang/rust/pull/167561)
+
+#### Clippy
+* [`digit_groupings`: change applicability back to MachineApplicable](https://github.com/rust-lang/rust-clippy/pull/18238)
+* [`large_futures`: lint when the future is user code but the await is macro-generated](https://github.com/rust-lang/rust-clippy/pull/17698)
+* [added MSRV check (≥1.100.0) to `empty_enums`](https://github.com/rust-lang/rust-clippy/pull/18249)
+* [extended `get_first` lint to lint mut variant as well](https://github.com/rust-lang/rust-clippy/pull/18115)
+* [fix `needless-pass-by-ref-mut` span calculation for parenthesized type](https://github.com/rust-lang/rust-clippy/pull/18129)
+* [fix `nonminimal_bool` and `overly_complex_bool_expr` suggesting `||` without parentheses in let chains](https://github.com/rust-lang/rust-clippy/pull/18166)
+* [fix `ptr_arg` ICE when having escaping bound vars](https://github.com/rust-lang/rust-clippy/pull/18240)
+* [fix `question_mark` suggestion error when having `ref` or `ref mut` in `match`](https://github.com/rust-lang/rust-clippy/pull/18199)
+
+#### Rust-Analyzer
+* [support flycheckWorkspace runnable in rust-project.json](https://github.com/rust-lang/rust-analyzer/pull/23781)
+* [fix `rustc_private` proc macro discovery when crate name contains '-'](https://github.com/rust-lang/rust-analyzer/pull/23816)
+* [SCIP `enclosing_range` should be lexically enclosing](https://github.com/rust-lang/rust-analyzer/pull/23819)
+* [fix panic on `self_` as a parameter name](https://github.com/rust-lang/rust-analyzer/pull/23806)
+* [reject rename in braced and starred use statements](https://github.com/rust-lang/rust-analyzer/pull/23798)
+* [set the never type fallback to `!`](https://github.com/rust-lang/rust-analyzer/pull/22127)
+* [two small token tree perf improvements](https://github.com/rust-lang/rust-analyzer/pull/23827)
 
 ### Rust Compiler Performance Triage
 
@@ -307,7 +362,11 @@ Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
 
 # Quote of the Week
 
-<!-- QOTW goes here -->
+> And now we have an entire, modern, feature complete filesystem, 100% in Rust. Oh my. I finally get to work in a language with a real type system :)
+
+– [Kent Overstreet on his blog](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
+
+Despite a lack of suggestions, llogiq is fairly pleased with his choice.
 
 [Please submit quotes and vote for next week!](https://users.rust-lang.org/t/twir-quote-of-the-week/328)
 
