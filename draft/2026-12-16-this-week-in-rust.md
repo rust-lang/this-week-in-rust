@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Diting v0.15.0: Building a Single-Binary Rust + V8 Web Engine for AI Agents (Zero Chromium, 72.38% Tier-A WPT)](https://dev.to/yaoming_huang_7e35dcf9893/diting-v0150-building-a-single-binary-rust-v8-web-engine-for-ai-agents-zero-chromium-7238-46d4)
 
 ### Rust Walkthroughs
 
