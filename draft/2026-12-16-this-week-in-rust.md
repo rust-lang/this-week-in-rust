@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 ### Rust Walkthroughs
+* [video] [series] [Build a Wallet API in Rust — Part 11: Password Hashing and JWT Auth Done Right](https://www.youtube.com/watch?v=UKC7gNROOzE)
 
 ### Research
 
