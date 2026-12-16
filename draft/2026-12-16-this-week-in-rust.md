@@ -59,6 +59,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [Should you join the Rustaceans?](https://d3nzus.github.io/posts/should-you-join-the-rustaceans/)
 * [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [AI Contributions to Open Source and Rust LLM Policy](https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/)
+* [Blunderbuss is a minimalist "safe by default" coding harness, written in Rust and aligned with the Rust LLM policy](https://unbreakinglab.org/project/blunderbuss)
 * [Open-sourcing Infire: Lessons from building an inference engine in Rust](https://blog.cloudflare.com/open-sourcing-infire/)
 * [Cross-Platform Rust Allocators: Why I Chose mimalloc Over jemalloc (+ Space Sim Benchmarks)](https://vilgelm.com/blog/19-cross-platform-rust-allocators-why-i-chose-mimalloc-over/)
 * [Getting started with embedded Rust and Embassy](https://kerkour.com/embedded-rust-quickstart-embassy)
