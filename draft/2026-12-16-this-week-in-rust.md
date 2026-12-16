@@ -56,6 +56,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [An Extra 40 ms on Every Wi-Fi Request: iOS Nagle Meets Linux Delayed ACK](https://derrors.github.io/iphone-control/en/blog/linux-wifi-tcp-quickack)
 * [video] [More actors with Tokio by Rafael Bachmann](https://www.youtube.com/watch?v=8yyt0HkpNJk)
 * [Replacing flume made our actor mailboxes faster](https://heikoseeberger.de/2026-12-14-replacing-flume/)
+* [RSPHP Part 3: C-based Macros](https://scherzer.dev/Blog/20261215-rsphp-macros-c)
 
 ### Research
 
