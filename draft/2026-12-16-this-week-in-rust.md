@@ -57,6 +57,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [video] [More actors with Tokio by Rafael Bachmann](https://www.youtube.com/watch?v=8yyt0HkpNJk)
 * [Replacing flume made our actor mailboxes faster](https://heikoseeberger.de/2026-12-14-replacing-flume/)
 * [RSPHP Part 3: C-based Macros](https://scherzer.dev/Blog/20261215-rsphp-macros-c)
+* [video] [series] [Build a Wallet API in Rust — Part 11: Password Hashing and JWT Auth Done Right](https://www.youtube.com/watch?v=UKC7gNROOzE)
 
 ### Research
 
