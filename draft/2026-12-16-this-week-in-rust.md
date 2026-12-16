@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Getting started with embedded Rust and Embassy](https://kerkour.com/embedded-rust-quickstart-embassy)
 
 ### Rust Walkthroughs
 
