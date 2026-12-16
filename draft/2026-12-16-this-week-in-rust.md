@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Why PSNR Lied on 2x Anime Restoration, and Three Vulkan Bugs a 165 Hz Wayland Display Caught](https://pedronalis.github.io/rpv/blog/psnr-and-gpu-clocks.html)
+
 ### Rust Walkthroughs
 
 ### Research
