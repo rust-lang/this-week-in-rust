@@ -190,7 +190,7 @@ which are reaching a decision. Express your opinions now.
 #### Tracking Issues & PRs
 
 ##### [Rust](https://github.com/rust-lang/rust/issues?q=is%3Aopen%20label%3Afinal-comment-period%20sort%3Aupdated-desc%20state%3Aopen)
-* [implement PartialEq<VecDeque<U>> for Vec<T>, &[T], &mut [T], [T; N], &[T; N] and &mut [T; N]](https://github.com/rust-lang/rust/pull/163753)
+* [implement `PartialEq<VecDeque<U>>` for `Vec<T>`, `&[T]`, `&mut [T]`, `[T; N]`, `&[T; N]` and `&mut [T; N]`](https://github.com/rust-lang/rust/pull/163753)
 * [Register wf obligation for closure's return type](https://github.com/rust-lang/rust/pull/163365)
 * [`JoinHandle::is_finished`: check if the thread has exited on Windows](https://github.com/rust-lang/rust/pull/167412)
 * [JoinHandle: mention that is_finished does not account for TLS destructors](https://github.com/rust-lang/rust/pull/167397)
