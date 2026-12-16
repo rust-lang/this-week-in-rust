@@ -38,23 +38,45 @@ and just ask the editors to select the category.
 -->
 
 ### Official
+* [Leadership Council update (December 2026)](https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/)
 
 ### Foundation
 
 ### Newsletters
+* [Rust Trends Issue 89 - Rust Rewrites Got Cheap. Proving Them Didn't](https://rust-trends.com/newsletter/rust-rewrites-got-cheap-proving-them-didnt/)
 
 ### Project/Tooling Updates
+* [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Rust Tokio Mutex vs Std Mutex: It's not about performance](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
+* [giong: the Rust async runtime built for the agent era](https://giong.run/)
+* [Why the Rust-vs-Go Choice for Your AI Serving Layer Depends on One Question: Have You Measured a GC Pause?](https://www.thenextgentechinsider.com/posts/why-the-rust-vs-go-choice-for-your-ai-serving-layer-depends-on-one-question-have-you-measured-a-gc-p)
+* [If It ain't Broke, Rewrite It in Rust](https://www.linkedin.com/pulse/aint-broke-rewrite-rust-rohit-mugalya-a-r-bf2af)
+* [Should you join the Rustaceans?](https://d3nzus.github.io/posts/should-you-join-the-rustaceans/)
+* [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
+* [AI Contributions to Open Source and Rust LLM Policy](https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/)
+* [Open-sourcing Infire: Lessons from building an inference engine in Rust](https://blog.cloudflare.com/open-sourcing-infire/)
+* [Cross-Platform Rust Allocators: Why I Chose mimalloc Over jemalloc (+ Space Sim Benchmarks)](https://vilgelm.com/blog/19-cross-platform-rust-allocators-why-i-chose-mimalloc-over/)
+* [Getting started with embedded Rust and Embassy](https://kerkour.com/embedded-rust-quickstart-embassy)
 
 ### Rust Walkthroughs
+* [Expanding proc macros without executing them](https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/)
+* [Building a chess engine in Rust: from an immature thesis to a Lichess bot](https://www.printezisn.com/blog/post/building-a-chess-engine-in-rust/)
+* [An Extra 40 ms on Every Wi-Fi Request: iOS Nagle Meets Linux Delayed ACK](https://derrors.github.io/iphone-control/en/blog/linux-wifi-tcp-quickack)
+* [video] [More actors with Tokio by Rafael Bachmann](https://www.youtube.com/watch?v=8yyt0HkpNJk)
+* [Replacing flume made our actor mailboxes faster](https://heikoseeberger.de/2026-12-14-replacing-flume/)
+* [RSPHP Part 3: C-based Macros](https://scherzer.dev/Blog/20261215-rsphp-macros-c)
+* [video] [series] [Build a Wallet API in Rust — Part 11: Password Hashing and JWT Auth Done Right](https://www.youtube.com/watch?v=UKC7gNROOzE)
 
 ### Research
 
 ### Miscellaneous
+* [Rustifarians or cRustacean? Rust grows ever more important in Linux](https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030)
+* [Dots on Die: Measuring & Optimizing on CPU computes](https://pker.xyz/posts/simpleDots)
 
 ## Crate of the Week
 
