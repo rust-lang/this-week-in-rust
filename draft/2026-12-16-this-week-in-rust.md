@@ -205,7 +205,26 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ### Rust Compiler Performance Triage
 
-<!-- Perf results go here -->
+Excellent week for performance, with a few significant improvements that led
+to average 3.7% less instructions across primary benchmarks.
+
+Triage done by **@simulacrum**.
+Revision range: [1a70eb84..5ec8cf47](https://perf.rust-lang.org/?start=1a70eb840fb8121ed6a80998b2c2d229a4db001a&end=5ec8cf47b045e3edffe3b65a1df6f3271c15833f&absolute=false&stat=instructions%3Au)
+
+**Summary**:
+
+| (instructions:u)                   | mean  | range           | count |
+|:----------------------------------:|:-----:|:---------------:|:-----:|
+| Regressions ❌ <br /> (primary)    | -     | -               | 0     |
+| Regressions ❌ <br /> (secondary)  | 2.1%  | [0.2%, 4.7%]    | 18    |
+| Improvements ✅ <br /> (primary)   | -3.7% | [-39.1%, -0.6%] | 363   |
+| Improvements ✅ <br /> (secondary) | -2.7% | [-60.2%, -0.3%] | 339   |
+| All ❌✅ (primary)                 | -3.7% | [-39.1%, -0.6%] | 363   |
+
+3 Regressions, 9 Improvements, 7 Mixed; 3 of them in rollups
+188 artifact comparisons made in total
+
+[Full report here](https://github.com/rust-lang/rustc-perf/blob/main/triage/2026/2026-12-13.md)
 
 ### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
 
