@@ -50,6 +50,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Cross-Platform Rust Allocators: Why I Chose mimalloc Over jemalloc (+ Space Sim Benchmarks)](https://vilgelm.com/blog/19-cross-platform-rust-allocators-why-i-chose-mimalloc-over/)
 
 ### Rust Walkthroughs
 * [An Extra 40 ms on Every Wi-Fi Request: iOS Nagle Meets Linux Delayed ACK](https://derrors.github.io/iphone-control/en/blog/linux-wifi-tcp-quickack)
