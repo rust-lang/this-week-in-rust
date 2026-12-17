@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Encore introduces an open-source Cloud SDK for Rust that lets you declare cloud infra in code and run it all locally](https://encore.dev/rs)
+
 ### Rust Walkthroughs
 
 ### Research
