@@ -53,7 +53,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Rust Walkthroughs
 
 ### Research
-
+Formally Verifying a Solana Rust Order Book: 28 Properties Proven, Two Bugs Fixed: https://www.harmonic.fun/aristotle/case-studies/manifest/
 ### Miscellaneous
 
 ## Crate of the Week
