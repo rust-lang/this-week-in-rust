@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Splitting a Rust crate's LLVM codegen across servers without forking rustc](https://shardc.dev/blog/splitting-rustc-llvm-cgus-across-servers/)
+
 ### Research
 
 ### Miscellaneous
