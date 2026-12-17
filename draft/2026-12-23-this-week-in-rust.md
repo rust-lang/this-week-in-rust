@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [What happens to UTXO block space when you require dual post-quantum signatures from genesis?](https://github.com/rime-network/rime/discussions/2)
+
 ### Rust Walkthroughs
 
 ### Research
