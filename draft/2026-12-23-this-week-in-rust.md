@@ -54,6 +54,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Research
 
+* [Diesel User Survey](https://cryptpad.fr/form/#/2/form/view/p0lmiZqtL2DIAoraUh-ss+d8k-ABhWH5zn2Q9Ka1nNU/)
+
 ### Miscellaneous
 
 ## Crate of the Week
