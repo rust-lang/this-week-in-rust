@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [How I Built a Windows Live Wallpaper Engine in Rust Using ~45 MB RAM](https://dev.to/aliumutidizz/how-i-built-a-windows-live-wallpaper-engine-in-rust-using-45-mb-ram-4p4c)
+
 ### Research
 
 ### Miscellaneous
