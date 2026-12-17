@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Hitting 100% WPT WebCryptoAPI and 4× Faster DOM Mutations in a Zero-Chromium Rust + V8 Engine](https://diting.aginx.net/blog/v0160-en.html)
+
 ### Research
 
 ### Miscellaneous
