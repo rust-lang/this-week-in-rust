@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Blunderbuss is a brain-friendly safe by default coding harness, written in Rust and aligned with the Rust LLM policy](https://unbreakinglab.org/project/blunderbuss)
+
 ### Rust Walkthroughs
 
 ### Research
