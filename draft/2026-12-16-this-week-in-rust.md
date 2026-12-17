@@ -40,8 +40,6 @@ and just ask the editors to select the category.
 ### Official
 * [Leadership Council update (December 2026)](https://blog.rust-lang.org/inside-rust/2026/12/10/leadership-council-update/)
 
-### Foundation
-
 ### Newsletters
 * [Rust Trends Issue 89 - Rust Rewrites Got Cheap. Proving Them Didn't](https://rust-trends.com/newsletter/rust-rewrites-got-cheap-proving-them-didnt/)
 
@@ -71,8 +69,6 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [Replacing flume made our actor mailboxes faster](https://heikoseeberger.de/2026-12-14-replacing-flume/)
 * [RSPHP Part 3: C-based Macros](https://scherzer.dev/Blog/20261215-rsphp-macros-c)
 * [video] [series] [Build a Wallet API in Rust — Part 11: Password Hashing and JWT Auth Done Right](https://www.youtube.com/watch?v=UKC7gNROOzE)
-
-### Research
 
 ### Miscellaneous
 * [Rustifarians or cRustacean? Rust grows ever more important in Linux](https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030)
@@ -355,7 +351,7 @@ Email the [Rust Community Team][community] for access.
 
 ## Jobs
 
-Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
+Please see the latest [Who's Hiring thread on r/rust](https://www.reddit.com/r/rust/comments/1xzlbqp/official_rrust_whos_hiring_thread_for_jobseekers/)
 
 # Quote of the Week
 
