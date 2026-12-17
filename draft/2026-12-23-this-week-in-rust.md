@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Host a Rust Axum API with PostgreSQL on scale-to-zero microVMs](https://gregale.dev/articles/host-rust-axum-postgres-scale-to-zero)
+
 ### Research
 
 ### Miscellaneous
