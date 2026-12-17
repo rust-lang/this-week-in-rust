@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Linux Gave My Load Tester the Slowest Cores: Five Lessons About Rust, and One About Benchmarking](https://www.tag1.com/blog/goose-load-tester-slowest-cores/)
+
 ### Rust Walkthroughs
 
 ### Research
