@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Compare Bern UI vs Tauri, GPUI, Flutter, Dioxus, Electron, Qt, Slint & WaterUI](https://bern.aimes-soft.com/compare)
+
 ### Rust Walkthroughs
 
 ### Research
