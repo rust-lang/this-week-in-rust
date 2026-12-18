@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Making snow settle on other apps' windows, on macOS and Windows, from Rust](https://dev.to/nothink_5df5c6106cd93acbd/making-snow-settle-on-other-apps-windows-on-macos-and-windows-from-rust-5hb7)
+
 ### Research
 
 ### Miscellaneous
