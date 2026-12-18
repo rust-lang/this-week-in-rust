@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Six Languages, One Messy Pipeline: A Data Platform Architect's Benchmark of GH Archive ETL](https://firatcelik.tech/writing/six-languages-one-messy-pipeline-gh-archive-benchmark)
+
 ### Rust Walkthroughs
 
 ### Research
