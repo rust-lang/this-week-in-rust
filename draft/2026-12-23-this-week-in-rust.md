@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [RAM-Only Ephemeral AI Chat, SHA-Pinned Model Weights, and Hardware-Gated Vault Keys in Rust](https://vahren.rall.digital/blog/ram-only-ai-and-pinned-weights-in-rust/)
+
 ### Research
 
 ### Miscellaneous
