@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Rust Declarative Macros: Tips, Tricks, and Tooling](https://sigseis.dev/articles/2026/12/15)
+
 ### Research
 
 ### Miscellaneous
