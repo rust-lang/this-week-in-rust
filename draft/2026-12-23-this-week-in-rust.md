@@ -44,6 +44,8 @@ and just ask the editors to select the category.
 ### Newsletters
 
 ### Project/Tooling Updates
+* [Introducing Monet: First Rust web framework with structured concurrency](https://github.com/ugoa/monet) ([discussions](https://www.reddit.com/r/rust/comments/1ymcy1e/monet_a_rust_web_framework_with_structured/))
+
 
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
