@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [AirR compiles to Rust and uses Lean 4 to verify code logic at compile time](https://airr-lang.github.io/intro/)
+
 ### Research
 
 ### Miscellaneous
