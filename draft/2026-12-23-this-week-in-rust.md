@@ -54,6 +54,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Research
 
+* [How much latency does local tool-call inspection actually add?](https://modelwarden.ai/research/tool-call-inspection-latency)
+
 ### Miscellaneous
 
 ## Crate of the Week
