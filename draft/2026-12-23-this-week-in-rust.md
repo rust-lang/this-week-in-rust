@@ -45,12 +45,12 @@ and just ask the editors to select the category.
 
 ### Project/Tooling Updates
 
-* [Unterm v0.76.0 — Pure-Rust GPU terminal: 38% faster TUI repaints via scrollback row-buffer pooling, Win32 GDI capture & OS-vault MCP connectors](https://unterm.app/blog/agent-runtime-v076)
-
 <!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+
+* [How we stopped Claude Code scrollback jumps and cut TUI repaint p50 by 38% via row-buffer pooling in Rust](https://unterm.app/blog/agent-runtime-v076)
 
 ### Rust Walkthroughs
 
