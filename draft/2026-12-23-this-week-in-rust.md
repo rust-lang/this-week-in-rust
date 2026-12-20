@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [How I Built a Browser-Forgiving, Offline Desktop Terminal in Rust + Tauri v2](https://dev.to/localhost-server/how-i-built-a-browser-forgiving-offline-desktop-terminal-in-rust-tauri-v2-3b8a)
+
 ### Research
 
 ### Miscellaneous
