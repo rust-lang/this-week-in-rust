@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Moving CodeNomad from Electron and Tauri to Rust and Rune](https://neuralnomadsai.org/blog/moving-from-electron-and-tauri-to-rust-and-rune/)
+
 ### Rust Walkthroughs
 
 ### Research
