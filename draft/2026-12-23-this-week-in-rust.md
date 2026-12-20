@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [How AI coding agents fake green tests (3 real diffs) and the 5 bugs I hit building a Rust AST gate](https://dev.to/realudachnik/how-ai-coding-agents-fake-green-tests-3-real-diffs-and-the-5-bugs-i-hit-building-a-rust-ast-gate-232h)
+
 ### Research
 
 ### Miscellaneous
