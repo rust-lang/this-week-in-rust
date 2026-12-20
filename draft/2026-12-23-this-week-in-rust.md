@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Why we stopped attaching chrome.debugger on every turn](https://dev.to/joenayer/why-we-stopped-attaching-chromedebugger-on-every-turn-2j3e)
+
 ### Rust Walkthroughs
 
 ### Research
