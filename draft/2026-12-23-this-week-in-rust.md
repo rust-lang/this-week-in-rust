@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Apache Asyncband Graduates from the ASF Incubator](https://www.tisonkun.io/posts/apache-asyncband-graduation/)
+
 ### Rust Walkthroughs
 
 ### Research
