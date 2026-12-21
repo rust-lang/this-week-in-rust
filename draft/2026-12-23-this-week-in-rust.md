@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 ### Rust Walkthroughs
+* [When `return 1` returns 7: diff testing gccrs against rustc](https://dev.to/utkarshbahuguna/when-return-1-returns-7-2pne)
 
 ### Research
 
