@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Exporting .docx to PDF in 10-28 ms with Pure Rust](https://bitefoundry.dev/guides/pure-rust-docx-pdf-export-skrifa-krilla)
+
 ### Research
 
 ### Miscellaneous
