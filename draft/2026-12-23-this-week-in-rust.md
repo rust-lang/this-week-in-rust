@@ -128,7 +128,27 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ### Rust Compiler Performance Triage
 
-<!-- Perf results go here -->
+A relatively quiet week, with the bigger improvements caused by a bump in `smallvec` and by replacing a HashMap with a IndexVec.
+The regressions in rustdoc are caused by adding a new notable trait, and are being looked in to.
+
+Triage done by **@JonathanBrouwer**.
+Revision range: [5ec8cf47..361f5fbf](https://perf.rust-lang.org/?start=5ec8cf47b045e3edffe3b65a1df6f3271c15833f&end=361f5fbf3dfb9e552d9871f22b6633d0bdbcde50&absolute=false&stat=instructions%3Au)
+
+**Summary**:
+
+| (instructions:u)                   | mean  | range           | count |
+|:----------------------------------:|:-----:|:---------------:|:-----:|
+| Regressions ❌ <br /> (primary)    | 0.4%  | [0.1%, 1.0%]    | 13    |
+| Regressions ❌ <br /> (secondary)  | 1.0%  | [0.1%, 9.4%]    | 50    |
+| Improvements ✅ <br /> (primary)   | -0.9% | [-23.6%, -0.2%] | 194   |
+| Improvements ✅ <br /> (secondary) | -2.3% | [-39.1%, -0.1%] | 172   |
+| All ❌✅ (primary)                 | -0.9% | [-23.6%, 1.0%]  | 207   |
+
+
+4 Regressions, 3 Improvements, 9 Mixed; 5 of them in rollups
+196 artifact comparisons made in total
+
+[Full report here](https://github.com/rust-lang/rustc-perf/blob/5efa305bf0723f32448f115c2256acdc3055123e/triage/2026/2026-12-21.md)
 
 ### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
 
@@ -195,6 +215,8 @@ Rusty Events between 2026-12-23 - 2027-01-20 🦀
     * [**Rust Hack and Learn**](https://www.meetup.com/rust-berlin/events/317328457/)
 * 2026-12-20 | Virtual (Dallas, TX, US) | [Dallas Rust User Meetup](https://www.meetup.com/dallasrust)
     * [**Rust Deep Learning: Third Sunday**](https://www.meetup.com/dallasrust/events/316563036/)
+* 2026-12-21 - 2027-01-02 | Virtual | [virtax](https://github.com/boxd-sh/virtax)
+    * [**virtax Holiday Hackathon**](https://virtax.dev/hackathon/)
 * 2026-12-22 | Virtual (Dallas, TX, US) | [Dallas Rust User Meetup](https://www.meetup.com/dallasrust)
     * [**Fourth Tuesday Rust Bookclub**](https://www.meetup.com/dallasrust/events/310254766/)
 * 2026-12-28 | Virtual | [Cot.rs](https://discord.cot.rs/)
