@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Introducing cargo-ward: deterministic static security verification for Rust APIs](https://klarion.sh/blog/introducing-cargo-ward-static-security-verifier-for-rust)
+
 ### Rust Walkthroughs
 
 ### Research
