@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Blind-testing AI agent firewalls on 600 unseen attacks: ~1 ms pure Rust vs an 816B LLM judge](https://dev.to/beaconfirewall/blind-testing-ai-agent-firewalls-on-600-unseen-attacks-1-ms-pure-rust-vs-an-816b-llm-judge-5fpl)
+
 ### Rust Walkthroughs
 
 ### Research
