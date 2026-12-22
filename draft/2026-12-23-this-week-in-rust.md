@@ -195,6 +195,8 @@ Rusty Events between 2026-12-23 - 2027-01-20 🦀
     * [**Rust Hack and Learn**](https://www.meetup.com/rust-berlin/events/317328457/)
 * 2026-12-20 | Virtual (Dallas, TX, US) | [Dallas Rust User Meetup](https://www.meetup.com/dallasrust)
     * [**Rust Deep Learning: Third Sunday**](https://www.meetup.com/dallasrust/events/316563036/)
+* 2026-12-21 - 2027-01-02 | Virtual | [virtax](https://github.com/boxd-sh/virtax)
+    * [**virtax Holiday Hackathon**](https://virtax.dev/hackathon/)
 * 2026-12-22 | Virtual (Dallas, TX, US) | [Dallas Rust User Meetup](https://www.meetup.com/dallasrust)
     * [**Fourth Tuesday Rust Bookclub**](https://www.meetup.com/dallasrust/events/310254766/)
 * 2026-12-28 | Virtual | [Cot.rs](https://discord.cot.rs/)
