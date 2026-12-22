@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Lock-free load balancers that forget their state](https://cab-ingenierie.com/en/labs/lock-free-load-balancers-stoa-gateway)
+
 ### Research
 
 ### Miscellaneous
