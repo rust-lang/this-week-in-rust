@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Scaling a 100K-Star Rust Space Sim: rayon vs tokio vs smol, Pairing mimalloc, and Eliminating 3.25s Frame Freezes](https://vilgelm.com/blog/30-scaling-a-100k-star-rust-space-sim-rayon-vs-tokio-vs-smol/)
+
 ### Research
 
 ### Miscellaneous
