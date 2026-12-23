@@ -45,13 +45,6 @@ and just ask the editors to select the category.
 ### Foundation
 * [CFP is Open!](https://rustfoundation.org/media/cfp-is-open/)
 
-### Newsletters
-
-### Project/Tooling Updates
-
-<!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
-See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
-
 ### Observations/Thoughts
 * [SpectreTLC: Teaching a Model Checker to Hurry Up](https://akkeshavan.github.io/ak-webpage/blog/spectretlc-teaching-a-model-checker-to-hurry-up/)
 * [Rust vs Go in 2026: Why the Rewrites Happen, and What I Measured](https://caverav.cl/posts/rust-vs-go-2026/)
@@ -325,7 +318,7 @@ Email the [Rust Community Team][community] for access.
 
 ## Jobs
 
-Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
+Please see the latest [Who's Hiring thread on r/rust](https://www.reddit.com/r/rust/comments/1xzlbqp/official_rrust_whos_hiring_thread_for_jobseekers/)
 
 # Quote of the Week
 
