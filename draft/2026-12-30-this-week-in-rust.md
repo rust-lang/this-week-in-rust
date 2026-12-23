@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [I scanned 7.5 GB of my Claude Code logs in Rust — here is what I found](https://dev.to/dawonlee/i-scanned-75-gb-of-my-claude-code-logs-in-rust-here-is-what-i-found-ime)
+
 ### Rust Walkthroughs
 
 ### Research
