@@ -58,7 +58,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ## Crate of the Week
 
-<!-- COTW goes here -->
+This week's crate is [rust-actor-framework](https://crates.io/crates/rust-actor-framework), a statically typed actor framework.
+
+Thanks to [Phil Skillwon](https://users.rust-lang.org/t/crate-of-the-week/2704/1750) for the self-suggestion!
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
@@ -112,7 +114,6 @@ If you are a feature implementer and would like your RFC to appear on the above 
 label to your RFC along with a comment providing testing instructions and/or guidance on which aspect(s) of the feature
 need testing.
 
-
 ## Call for Participation - Events
 
 Are you a new or experienced speaker looking for a place to share something cool? This section highlights events that are being planned and are accepting submissions to join their event as a speaker.
@@ -124,7 +125,75 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ## Updates from the Rust Project
 
-<!-- Rust updates go here -->
+614 pull requests were [merged in the last week][merged]
+
+[merged]: https://github.com/search?q=is%3Apr+org%3Arust-lang+is%3Amerged+merged%3A2026-12-15..2026-12-22
+
+#### Compiler
+* [add unstable flag for emitting debuginfo for constant integer items up to 64 bits⁠](https://github.com/rust-lang/rust/pull/166501)
+* [fix known alias liveness issues](https://github.com/rust-lang/rust/pull/161154)
+* [fix where clause parsing of type aliases & const items](https://github.com/rust-lang/rust/pull/165256)
+* [`include_str!` optimizations](https://github.com/rust-lang/rust/pull/167666)
+* [`offload`: add `LibOffload` option for Offload Flag](https://github.com/rust-lang/rust/pull/167676)
+* [pass c variadic complex float](https://github.com/rust-lang/rust/pull/167231)
+* [suggest Rust format for Python `!r` and `!s` conversions](https://github.com/rust-lang/rust/pull/167578)
+* [suggest `Self` instead of `self` in the type of an unnamed parameter](https://github.com/rust-lang/rust/pull/167331)
+* [suggest local type annotations from return and block contexts](https://github.com/rust-lang/rust/pull/167678)
+* [suggest swapping `==` operands when unsuffixed literals are involved](https://github.com/rust-lang/rust/pull/166178)
+* [support boolean expressions in `is_*_feature_detected!`](https://github.com/rust-lang/rust/pull/165619)
+* [`typeck`: store `node_types` in an `IndexVec` instead of a `HashMap`](https://github.com/rust-lang/rust/pull/167029)
+* [view-types: add a `view_projection!()` macro](https://github.com/rust-lang/rust/pull/166587)
+* [view-types: rework field checking](https://github.com/rust-lang/rust/pull/167203)
+* [view-types: teach the borrow checker about view types](https://github.com/rust-lang/rust/pull/167447)
+
+#### Library
+* [add associated function `Box::into_inner_with_allocator`](https://github.com/rust-lang/rust/pull/166271)
+* [add `write_bytes_volatile`](https://github.com/rust-lang/rust/pull/167612)
+* [`BinaryHeap`: make `clone_from` match `clone`, drop `AllocatorNightly` bound …](https://github.com/rust-lang/rust/pull/167617)
+* [BPF: allow all libcalls](https://github.com/rust-lang/rust/pull/165353)
+* [complex numbers: add c-variadic support on x86 and `x86_64`](https://github.com/rust-lang/rust/pull/167706)
+* [f16b constants](https://github.com/rust-lang/rust/pull/167395)
+* [fix forgotten allocator in `BTreeMap::clone`](https://github.com/rust-lang/rust/pull/167850)
+* [fix inconsistent range bound validation in BTreeMap and BTreeSet](https://github.com/rust-lang/rust/pull/167667)
+* [fix integer overflow in `StableHash`](https://github.com/rust-lang/rust/pull/167856)
+* [fix `Split{,Mut}::size_hint` overflow on ZST slices of length `usize::MAX`](https://github.com/rust-lang/rust/pull/167303)
+* [reflection: add `TypeId::align`](https://github.com/rust-lang/rust/pull/167904)
+* [reflection: add `fn_def_to_code` method on TypeId](https://github.com/rust-lang/rust/pull/167381)
+* [stabilize `once_cell_get_mut`](https://github.com/rust-lang/rust/pull/167851)
+
+#### Cargo
+* [`build-analysis`: tolerate unknown log events and dirty reasons](https://github.com/rust-lang/cargo/pull/17941)
+* [`config` add the alias table to the schema](https://github.com/rust-lang/cargo/pull/17951)
+* [`config`: add `struct` for install table](https://github.com/rust-lang/cargo/pull/17960)
+* [`config`: don't merge alias between layers](https://github.com/rust-lang/cargo/pull/17844)
+* [`config`: fix a schema bug for progress](https://github.com/rust-lang/cargo/pull/17955)
+* [don't delete .dwo files when clearing the `out_dir`](https://github.com/rust-lang/cargo/pull/17950)
+* [`lints`: fix `unused_deps` false positives and negatives](https://github.com/rust-lang/cargo/pull/17897)
+* [`install`: `install.root` is now always config relative](https://github.com/rust-lang/cargo/pull/17784)
+* [`install`: treat `CARGO_INSTALL_ROOT` like other config env](https://github.com/rust-lang/cargo/pull/17952)
+* [resolver: keep locked but too-new versions](https://github.com/rust-lang/cargo/pull/17850)
+* [don't make files world writeable](https://github.com/rust-lang/cargo/pull/17949)
+
+#### Rustdoc
+* [fix private reexport display](https://github.com/rust-lang/rust/pull/167623)
+* [hide where clauses `T: [const Destruct]`](https://github.com/rust-lang/rust/pull/167123)
+* [simplify tabs handling in "settings" popover](https://github.com/rust-lang/rust/pull/165714)
+
+#### Clippy
+* [`cast_ptr_alignment`: suggest using `try_cast_aligned`](https://github.com/rust-lang/rust-clippy/pull/17864)
+* [demote `new_instead_of_clear` to nursery](https://github.com/rust-lang/rust-clippy/pull/18257)
+* [fix `iter_on_empty_collections` suggestion for `None` with specified type](https://github.com/rust-lang/rust-clippy/pull/18121)
+* [make `question_mark` to remove redundant block when outer scope will not be polluted](https://github.com/rust-lang/rust-clippy/pull/16936)
+* [preserve caller locations in closure rewrites](https://github.com/rust-lang/rust-clippy/pull/17720)
+
+#### Rust-Analyzer
+* [`diagnostics`: split `TraitImplIncorrectSafety` into distinct rustc errors](https://github.com/rust-lang/rust-analyzer/pull/22463)
+* [fallback refactorings](https://github.com/rust-lang/rust-analyzer/pull/23834)
+* [add `Clone` to some iterators over `la_arena::ArenaMap`](https://github.com/rust-lang/rust-analyzer/pull/23851)
+* [fix incorrect spans for operators in SCIP](https://github.com/rust-lang/rust-analyzer/pull/23859)
+* [reorder complete detail const value after import](https://github.com/rust-lang/rust-analyzer/pull/23870)
+* [support hover literal in macro](https://github.com/rust-lang/rust-analyzer/pull/23876)
+* [use correct errors in `LowererCtx::parent_arg`](https://github.com/rust-lang/rust-analyzer/pull/23865)
 
 ### Rust Compiler Performance Triage
 
@@ -249,7 +318,11 @@ Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
 
 # Quote of the Week
 
-<!-- QOTW goes here -->
+> We should think outside the box for ways to radically improve iteration time and enable distributed builds.
+
+– [Nicholas Matsakis on his blog](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/?utm_source=atom_feed)
+
+Look, I get it, you're all completely busy with christmas preparations, but please help this editor out next week, will ya?
 
 [Please submit quotes and vote for next week!](https://users.rust-lang.org/t/twir-quote-of-the-week/328)
 
