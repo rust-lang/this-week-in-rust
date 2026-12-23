@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [video] [series] [Build a Wallet API in Rust — Part 15: Background Jobs with Tokio](https://www.youtube.com/watch?v=bGANe8rddgI)
+
 ### Research
 
 ### Miscellaneous
