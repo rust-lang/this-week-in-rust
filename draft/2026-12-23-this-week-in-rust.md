@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Static TCB audit of 100 public Anthropic Rattle repos with a zero-dependency Rust CLI](https://github.com/Krshs90/rattle-guard/blob/main/docs/report-latest.md)
+
 ### Rust Walkthroughs
 
 ### Research
