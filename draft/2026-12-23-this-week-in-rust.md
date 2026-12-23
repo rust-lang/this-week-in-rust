@@ -56,6 +56,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Miscellaneous
 
+* [The stress check catches what the samples miss and escalates](https://github.com/Mattbusel/throng/blob/812437ac48b5363115d3c5a22ac392f1b828601a/crates/harness/tests/eval_ladder.rs#L244-L267)
+
 ## Crate of the Week
 
 <!-- COTW goes here -->
