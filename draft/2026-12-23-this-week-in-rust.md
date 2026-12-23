@@ -38,8 +38,12 @@ and just ask the editors to select the category.
 -->
 
 ### Official
+* [crates.io: API changes for crate versions](https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/)
+* [Announcing rustup 1.29.4](https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/)
+* [Program management in Fall 2026](https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/)
 
 ### Foundation
+* [CFP is Open!](https://rustfoundation.org/media/cfp-is-open/)
 
 ### Newsletters
 
@@ -49,12 +53,33 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [SpectreTLC: Teaching a Model Checker to Hurry Up](https://akkeshavan.github.io/ak-webpage/blog/spectretlc-teaching-a-model-checker-to-hurry-up/)
+* [Rust vs Go in 2026: Why the Rewrites Happen, and What I Measured](https://caverav.cl/posts/rust-vs-go-2026/)
+* [How to speed up the Rust compiler in December 2026](https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html)
+* [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
+* [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
+* [Beating optimized CUDA by 18% with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+* [Linux Gave My Load Tester the Slowest Cores: Five Lessons About Rust, and One About Benchmarking](https://www.tag1.com/blog/goose-load-tester-slowest-cores/)
+* [Apache Asyncband Graduates from the ASF Incubator](https://www.tisonkun.io/posts/apache-asyncband-graduation/)
+* [Introducing cargo-ward: deterministic static security verification for Rust APIs](https://klarion.sh/blog/introducing-cargo-ward-static-security-verifier-for-rust)
+* [A plugin system for Rust: Native Libraries vs Scripting Language vs WebAssembly](https://kerkour.com/plugin-system-rust)
 
 ### Rust Walkthroughs
+* [video] [RustCurious lesson 13: Lifetimes on Types](https://www.youtube.com/watch?v=TQqLazjKhuo)
+* [Splitting a Rust crate's LLVM codegen across servers without forking rustc](https://shardc.dev/blog/splitting-rustc-llvm-cgus-across-servers/)
+* [Rust Declarative Macros: Tips, Tricks, and Tooling](https://sigseis.dev/articles/2026/12/15)
+* [Making snow settle on other apps' windows, on macOS and Windows, from Rust](https://dev.to/nothink_5df5c6106cd93acbd/making-snow-settle-on-other-apps-windows-on-macos-and-windows-from-rust-5hb7)
+* [RAM-Only Ephemeral AI Chat, SHA-Pinned Model Weights, and Hardware-Gated Vault Keys in Rust](https://vahren.rall.digital/blog/ram-only-ai-and-pinned-weights-in-rust/)
+* [Exporting .docx to PDF in 10-28 ms with Pure Rust](https://bitefoundry.dev/guides/pure-rust-docx-pdf-export-skrifa-krilla)
+* [Scaling a 100K-Star Rust Space Sim: rayon vs tokio vs smol, Pairing mimalloc, and Eliminating 3.25s Frame Freezes](https://vilgelm.com/blog/30-scaling-a-100k-star-rust-space-sim-rayon-vs-tokio-vs-smol/)
+* [Lock-free load balancers that forget their state](https://cab-ingenierie.com/en/labs/lock-free-load-balancers-stoa-gateway)
+* [video] [series] [Build a Wallet API in Rust — Part 15: Background Jobs with Tokio](https://www.youtube.com/watch?v=bGANe8rddgI)
 
 ### Research
+* [Diesel User Survey](https://cryptpad.fr/form/#/2/form/view/p0lmiZqtL2DIAoraUh-ss+d8k-ABhWH5zn2Q9Ka1nNU/)
 
 ### Miscellaneous
+* [Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5](https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO)
 
 ## Crate of the Week
 
