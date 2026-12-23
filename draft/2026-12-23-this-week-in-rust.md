@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Reylo for Rust: A better sqlx::query!](https://reylo.dev/blog/reylo-for-rust)
+
 ### Rust Walkthroughs
 
 ### Research
