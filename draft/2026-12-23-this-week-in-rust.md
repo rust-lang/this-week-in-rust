@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Pooling Mixed Windows, Linux, and macOS GPUs Over Encrypted QUIC Without Exposing Raw RPC Ports](https://dev.to/swarmmechanics/pooling-mixed-windows-linux-and-macos-gpus-over-encrypted-quic-without-exposing-raw-rpc-ports-2k2i)
 
 ### Rust Walkthroughs
 
