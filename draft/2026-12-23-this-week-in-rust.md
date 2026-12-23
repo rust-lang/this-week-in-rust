@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [A plugin system for Rust: Native Libraries vs Scripting Language vs WebAssembly](https://kerkour.com/plugin-system-rust)
 
 ### Rust Walkthroughs
 
