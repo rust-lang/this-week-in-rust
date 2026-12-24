@@ -116,6 +116,7 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 #### Compiler
 * [add unstable flag for emitting debuginfo for constant integer items up to 64 bits⁠](https://github.com/rust-lang/rust/pull/166501)
+* [fix integer overflow in `StableHash`](https://github.com/rust-lang/rust/pull/167856)
 * [fix known alias liveness issues](https://github.com/rust-lang/rust/pull/161154)
 * [fix where clause parsing of type aliases & const items](https://github.com/rust-lang/rust/pull/165256)
 * [`include_str!` optimizations](https://github.com/rust-lang/rust/pull/167666)
@@ -140,7 +141,6 @@ If you are an event organizer hoping to expand the reach of your event, please s
 * [f16b constants](https://github.com/rust-lang/rust/pull/167395)
 * [fix forgotten allocator in `BTreeMap::clone`](https://github.com/rust-lang/rust/pull/167850)
 * [fix inconsistent range bound validation in BTreeMap and BTreeSet](https://github.com/rust-lang/rust/pull/167667)
-* [fix integer overflow in `StableHash`](https://github.com/rust-lang/rust/pull/167856)
 * [fix `Split{,Mut}::size_hint` overflow on ZST slices of length `usize::MAX`](https://github.com/rust-lang/rust/pull/167303)
 * [reflection: add `TypeId::align`](https://github.com/rust-lang/rust/pull/167904)
 * [reflection: add `fn_def_to_code` method on TypeId](https://github.com/rust-lang/rust/pull/167381)
