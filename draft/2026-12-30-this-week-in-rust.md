@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [OS sandboxing and black-box evals in a native Rust coding agent](https://ftooling.dev/blog/os-sandboxing-and-black-box-evals)
+
 ### Research
 
 ### Miscellaneous
