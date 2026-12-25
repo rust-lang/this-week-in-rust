@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [I ran a punitive adversarial backtest on my Rust L2 whale-wall perp bot. It went from 75% WR to -0.57R/trade.](https://dev.to/onlybugs05/i-ran-a-punitive-adversarial-backtest-on-my-rust-l2-whale-wall-perp-bot-it-went-from-75-wr-to-47i7)
+
 ### Rust Walkthroughs
 
 ### Research
