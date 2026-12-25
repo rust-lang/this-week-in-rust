@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [The admin panel is dead. Long live the admin panel!](https://tevkert.dev/blog/the-admin-panel-is-dead)
+
 ### Rust Walkthroughs
 
 ### Research
