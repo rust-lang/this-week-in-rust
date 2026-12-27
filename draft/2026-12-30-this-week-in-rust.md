@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Learn Procedural Macros by Reinventing `thiserror`](https://suddle.dev/posts/proc-macros/)
+
 ### Research
 
 ### Miscellaneous
