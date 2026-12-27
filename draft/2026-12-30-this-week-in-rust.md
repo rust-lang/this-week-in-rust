@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Running Beacon's 30-second test kit: 8 agent actions, 2 allowed, 6 held](https://dev.to/beaconfirewall/running-beacons-30-second-test-kit-8-agent-actions-2-allowed-6-held-1bom)
+
 ### Research
 
 ### Miscellaneous
