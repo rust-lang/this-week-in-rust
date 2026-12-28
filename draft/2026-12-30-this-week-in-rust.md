@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Tracking Every Instruction's Fate in a Pure-Rust Decompiler](https://github.com/bnelabs/hand-of-zeus/blob/main/docs/articles/per-instruction-provenance.md)
+
 ### Research
 
 ### Miscellaneous
