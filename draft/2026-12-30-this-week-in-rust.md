@@ -128,7 +128,28 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ### Rust Compiler Performance Triage
 
-<!-- Perf results go here -->
+
+Quiet week because of holidays, but overall positive, coming mostly from not marking large closures as inline anymore.
+Another big win for incremental came from changing how we place drop glue for coroutines in codegen units.
+
+Triage done by **@panstremek**.
+Revision range: [361f5fbf..78d83d0e](https://perf.rust-lang.org/?start=361f5fbf3dfb9e552d9871f22b6633d0bdbcde50&end=78d83d0e10c4c51ac7ece97f9594c9570d2f5113&absolute=false&stat=instructions%3Au)
+
+**Summary**:
+
+| (instructions:u)                   | mean   | range           | count |
+|:----------------------------------:|:------:|:---------------:|:-----:|
+| Regressions ❌ <br /> (primary)    | 1.2%   | [0.2%, 2.5%]    | 3     |
+| Regressions ❌ <br /> (secondary)  | 1.2%   | [0.1%, 2.6%]    | 3     |
+| Improvements ✅ <br /> (primary)   | -15.8% | [-55.9%, -0.2%] | 12    |
+| Improvements ✅ <br /> (secondary) | -0.7%  | [-1.3%, -0.2%]  | 14    |
+| All ❌✅ (primary)                 | -12.4% | [-55.9%, 2.5%]  | 15    |
+
+
+1 Regression, 2 Improvements, 2 Mixed; 0 of them in rollups
+132 artifact comparisons made in total
+
+[Full report here](https://github.com/panstromek/rustc-perf/blob/ed8194b9850f55c89ce52dfe459b2041eb37f623/triage/2026/2026-12-28.md)
 
 ### [Approved RFCs](https://github.com/rust-lang/rfcs/commits/master)
 
