@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Why I Built a 30 MiB OS-Sandboxed Rust Browser for AI Agents](https://dev.to/liongpu/why-i-built-a-30-mib-os-sandboxed-rust-browser-for-ai-agents-benchmarked-against-chrome-firefox-47jl)
+
 ### Rust Walkthroughs
 
 ### Research
