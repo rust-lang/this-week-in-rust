@@ -51,6 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 ### Rust Walkthroughs
+* [Building Rsht: A Native Cross-Platform YouTube, Shorts & Music Desktop Client in Rust, egui, and libmpv](https://dev.to/manish0467/building-rsht-a-native-cross-platform-youtube-shorts-music-desktop-client-in-rust-egui-and-11do)
 
 ### Research
 
@@ -117,9 +118,9 @@ need testing.
 
 Are you a new or experienced speaker looking for a place to share something cool? This section highlights events that are being planned and are accepting submissions to join their event as a speaker.
 
-<!-- CFPs go here, use this format: * [**event name**](URL to CFP)| Date CFP closes in YYYY-MM-DD | city,state,country | Date of event in YYYY-MM-DD -->
-<!-- or if none - *No Calls for papers or presentations were submitted this week.* -->
-
+* [youtube-rs (Rsht) - Docs: update docs/distribution.md links and package filenames to v0.5.0](https://github.com/manish0467/youtube-rs/issues/2)
+* [youtube-rs (Rsht) - Accessibility: audit keyboard focus order and screen-reader labels in Watch and Shorts](https://github.com/manish0467/youtube-rs/issues/4)
+  
 If you are an event organizer hoping to expand the reach of your event, please submit a link to the website through a [PR to TWiR](https://github.com/rust-lang/this-week-in-rust) or by reaching out on [Bluesky](https://bsky.app/profile/thisweekinrust.bsky.social) or [Mastodon](https://mastodon.social/@thisweekinrust)!
 
 ## Updates from the Rust Project
