@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Zero-Dependency Rust FFI on Windows: Dynamic CUDA .cubin Caching and Parallel PrefetchVirtualMemory](https://qpwimblik.github.io/stackC/walkthrough-zero-dep-cuda-prefetch.html)
+
 ### Research
 
 ### Miscellaneous
