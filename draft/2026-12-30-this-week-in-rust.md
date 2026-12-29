@@ -49,6 +49,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Why I Built a Non-Root Rust Server Monitor for the AI Exploit Era](https://nesha.top/blog/why-i-built-sentinel-monitor/)
 
 ### Rust Walkthroughs
 
