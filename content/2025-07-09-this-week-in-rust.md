@@ -195,7 +195,7 @@ Revision range: [ad3b7257..0d11be5a](https://perf.rust-lang.org/?start=ad3b72576
 
 **Summary**:
 
-Note: We switched to a new benchmark machine at the begining of the period. We show summary based on slightly adjusted range [6988a8fe..8df4a58a](https://perf.rust-lang.org/?start=6988a8fea774a2a20ebebddb7dbf15dd6ef594f9&end=8df4a58ac47b778b093652d6190a6f9d54638774&absolute=false&stat=instructions%3Au) to avoid misleading comparisons from different machines.
+Note: We switched to a new benchmark machine at the beginning of the period. We show summary based on slightly adjusted range [6988a8fe..8df4a58a](https://perf.rust-lang.org/?start=6988a8fea774a2a20ebebddb7dbf15dd6ef594f9&end=8df4a58ac47b778b093652d6190a6f9d54638774&absolute=false&stat=instructions%3Au) to avoid misleading comparisons from different machines.
 
 | (instructions:u)                   | mean  | range           | count |
 |:----------------------------------:|:-----:|:---------------:|:-----:|
