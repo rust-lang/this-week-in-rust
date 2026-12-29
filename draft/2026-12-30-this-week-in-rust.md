@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Carnage Techniques: Never recompile the world for a change the world cannot see](https://github.com/stefanpenner/carnage/blob/main/docs/techniques/README.md)
+
 ### Research
 
 ### Miscellaneous
