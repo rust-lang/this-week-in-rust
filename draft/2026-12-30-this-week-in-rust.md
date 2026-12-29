@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [I revived a dead Android tablet as a PC dock — Rust straight to the framebuffer, no desktop](https://dev.to/oscarminjarez/i-revived-a-dead-android-tablet-as-a-pc-dock-rust-straight-to-the-framebuffer-no-desktop-3lg)
+
 ### Rust Walkthroughs
 
 ### Research
