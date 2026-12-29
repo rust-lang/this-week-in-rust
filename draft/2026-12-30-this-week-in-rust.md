@@ -51,7 +51,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 ### Observations/Thoughts
 
 ### Rust Walkthroughs
-* [RFID sensor with ESP32 and Rust](https://dariushmoshiri.com/esp-rfid-rust)
+* [RFID sensor with ESP32 and Rust](https://dariushmoshiri.com/posts/esp-rfid-rust/)
 
 ### Research
 
