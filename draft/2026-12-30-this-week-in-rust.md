@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Hardening channel writes (O_NOFOLLOW) and shell checks in Unicity AOS](https://hackerbane.com/case-studies/unicity-aos-channel-and-shell)
+
 ### Research
 
 ### Miscellaneous
