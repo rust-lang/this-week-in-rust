@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Turning the bar green: learning to program with LangQuest](https://silvan.zahno.dev/blog/langquest/)
+
 ### Rust Walkthroughs
 
 ### Research
