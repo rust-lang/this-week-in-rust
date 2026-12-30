@@ -52,7 +52,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
-* [After rayon: Getting the Next 4×–300× Speedups at 100K Stars with Pure Single-Threaded Rust](https://vilgelm.com/blog/34-after-rayon-getting-the-next-4-300-speedups-at-100k-stars-with/)
+* [After rayon: Single-Threaded Speedups at 100K Stars](https://vilgelm.com/blog/34-after-rayon-getting-the-next-4-300-speedups-at-100k-stars-with/)
 
 ### Research
 
