@@ -38,8 +38,10 @@ and just ask the editors to select the category.
 -->
 
 ### Official
+* [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 
 ### Foundation
+* [Rust Foundation Board Updates](https://rustfoundation.org/media/rust-foundation-board-updates-december-2026/)
 
 ### Newsletters
 
@@ -49,10 +51,20 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Rust in 2027: Runtime safety as the new normal](https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/)
+* [Put the design where the proof can see it](https://debasishg.github.io/blog/proof-centralize/)
+* [Inside a Provably Safe GPU Kernel: From Spec to Proof](https://nihalpasham.github.io/posts/inside-a-provably-safe-gpu-kernel/)
+* [The admin panel is dead. Long live the admin panel!](https://tevkert.dev/blog/the-admin-panel-is-dead)
 
 ### Rust Walkthroughs
+* [Bevy for Broadcast](https://spencer.imbleau.com/blog/bevy-for-broadcast/)
+* [OS sandboxing and black-box evals in a native Rust coding agent](https://ftooling.dev/blog/os-sandboxing-and-black-box-evals)
+* [RFID sensor with ESP32 and Rust](https://dariushmoshiri.com/posts/esp-rfid-rust/)
+* [Learn Procedural Macros by Reinventing `thiserror`](https://suddle.dev/posts/proc-macros/)
+* [Building Rsht: A Native Cross-Platform YouTube, Shorts & Music Desktop Client in Rust, egui, and libmpv](https://dev.to/manish0467/building-rsht-a-native-cross-platform-youtube-shorts-music-desktop-client-in-rust-egui-and-11do)
 
 ### Research
+* [Zero-Allocation Compiler-Level Reverse-Mode Autodiff for Real-Time Robotics in Rust (std::autodiff / LLVM Enzyme audit & rt-autodiff)](https://doi.org/10.5281/zenodo.25525336)
 
 ### Miscellaneous
 
