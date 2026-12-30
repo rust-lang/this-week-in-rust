@@ -62,6 +62,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [RFID sensor with ESP32 and Rust](https://dariushmoshiri.com/posts/esp-rfid-rust/)
 * [Learn Procedural Macros by Reinventing `thiserror`](https://suddle.dev/posts/proc-macros/)
 * [Building Rsht: A Native Cross-Platform YouTube, Shorts & Music Desktop Client in Rust, egui, and libmpv](https://dev.to/manish0467/building-rsht-a-native-cross-platform-youtube-shorts-music-desktop-client-in-rust-egui-and-11do)
+* [video] [series] [Build a Wallet API in Rust — Part 20: OpenAPI Docs with utoipa and Swagger UI](https://www.youtube.com/watch?v=gnFwoBw7t_o)
 
 ### Research
 * [Zero-Allocation Compiler-Level Reverse-Mode Autodiff for Real-Time Robotics in Rust (std::autodiff / LLVM Enzyme audit & rt-autodiff)](https://doi.org/10.5281/zenodo.25525336)
