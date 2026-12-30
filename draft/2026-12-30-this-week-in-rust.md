@@ -63,6 +63,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [Learn Procedural Macros by Reinventing `thiserror`](https://suddle.dev/posts/proc-macros/)
 * [Building Rsht: A Native Cross-Platform YouTube, Shorts & Music Desktop Client in Rust, egui, and libmpv](https://dev.to/manish0467/building-rsht-a-native-cross-platform-youtube-shorts-music-desktop-client-in-rust-egui-and-11do)
 
+* [After rayon: Single-Threaded Speedups at 100K Stars](https://vilgelm.com/blog/34-after-rayon-getting-the-next-4-300-speedups-at-100k-stars-with/)
+
 ### Research
 * [Zero-Allocation Compiler-Level Reverse-Mode Autodiff for Real-Time Robotics in Rust (std::autodiff / LLVM Enzyme audit & rt-autodiff)](https://doi.org/10.5281/zenodo.25525336)
 
