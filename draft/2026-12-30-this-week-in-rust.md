@@ -41,7 +41,7 @@ and just ask the editors to select the category.
 * [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 
 ### Foundation
-* [December 2026](https://rustfoundation.org/media/rust-foundation-board-updates-december-2026/)
+* [Rust Foundation Board Updates](https://rustfoundation.org/media/rust-foundation-board-updates-december-2026/)
 
 ### Newsletters
 
