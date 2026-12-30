@@ -69,6 +69,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [Zero-Allocation Compiler-Level Reverse-Mode Autodiff for Real-Time Robotics in Rust (std::autodiff / LLVM Enzyme audit & rt-autodiff)](https://doi.org/10.5281/zenodo.25525336)
 
 ### Miscellaneous
+* [cuda-oxide Demos](https://github.com/awdemos/cuda-oxide-demos)
 
 ## Crate of the Week
 
