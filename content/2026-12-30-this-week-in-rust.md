@@ -43,19 +43,12 @@ and just ask the editors to select the category.
 ### Foundation
 * [Rust Foundation Board Updates](https://rustfoundation.org/media/rust-foundation-board-updates-december-2026/)
 
-### Newsletters
-
-### Project/Tooling Updates
-
-<!-- IMPORTANT NOTE: We are no longer accepting pull request submissions for the Project/Tooling Updates section.
-See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
-
 ### Observations/Thoughts
-* [Securing Rust's supply chain with Trusted Publishing (and the mistakes to avoid)](https://kerkour.com/trusted-publishing)
 * [Rust in 2027: Runtime safety as the new normal](https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/)
 * [Put the design where the proof can see it](https://debasishg.github.io/blog/proof-centralize/)
 * [Inside a Provably Safe GPU Kernel: From Spec to Proof](https://nihalpasham.github.io/posts/inside-a-provably-safe-gpu-kernel/)
 * [The admin panel is dead. Long live the admin panel!](https://tevkert.dev/blog/the-admin-panel-is-dead)
+* [Securing Rust's supply chain with Trusted Publishing (and the mistakes to avoid)](https://kerkour.com/trusted-publishing)
 
 ### Rust Walkthroughs
 * [Bevy for Broadcast](https://spencer.imbleau.com/blog/bevy-for-broadcast/)
@@ -63,15 +56,12 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 * [RFID sensor with ESP32 and Rust](https://dariushmoshiri.com/posts/esp-rfid-rust/)
 * [Learn Procedural Macros by Reinventing `thiserror`](https://suddle.dev/posts/proc-macros/)
 * [Building Rsht: A Native Cross-Platform YouTube, Shorts & Music Desktop Client in Rust, egui, and libmpv](https://dev.to/manish0467/building-rsht-a-native-cross-platform-youtube-shorts-music-desktop-client-in-rust-egui-and-11do)
-
 * [After rayon: Single-Threaded Speedups at 100K Stars](https://vilgelm.com/blog/34-after-rayon-getting-the-next-4-300-speedups-at-100k-stars-with/)
 
 ### Research
 * [Zero-Allocation Compiler-Level Reverse-Mode Autodiff for Real-Time Robotics in Rust (std::autodiff / LLVM Enzyme audit & rt-autodiff)](https://doi.org/10.5281/zenodo.25525336)
 
-### Miscellaneous
-
-## Crate of the Week
+# Crate of the Week
 
 This week's crate is [du-t3](https://crates.io/crates/du-t3), a dependent type theory eDSL that runs directly inside Rust.
 
@@ -308,7 +298,7 @@ Email the [Rust Community Team][community] for access.
 
 ## Jobs
 
-Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
+Please see the latest [Who's Hiring thread on r/rust](https://www.reddit.com/r/rust/comments/1xzlbqp/official_rrust_whos_hiring_thread_for_jobseekers/)
 
 # Quote of the Week
 
