@@ -255,8 +255,6 @@ Rusty Events between 2026-12-30 - 2027-01-27 🦀
 ### Virtual
 * 2026-12-21 - 2027-01-02 | Virtual | [virtax](https://github.com/boxd-sh/virtax)
     * [**virtax Holiday Hackathon**](https://virtax.dev/hackathon/)
-* 2026-12-28 | Virtual | [Cot.rs](https://discord.cot.rs/)
-    * [**Cot.rs Monthly Town Hall**](https://discord.gg/QJS9G4AKp?event=1483942519350759444)
 * 2026-12-31 | Virtual (Berlin, DE) | [Rust Berlin](https://www.meetup.com/rust-berlin)
     * [**Rust Hack and Learn**](https://www.meetup.com/rust-berlin/events/317328460/)
 * 2026-12-31 | Virtual (Göteborg, SE) | [Rust Göteborg](https://www.meetup.com/rustgbg)
@@ -282,7 +280,15 @@ Rusty Events between 2026-12-30 - 2027-01-27 🦀
 * 2027-01-19 | Virtual (Washington, DC, US) | [Rust DC](https://www.meetup.com/rustdc)
     * [**Mid-month Rustful**](https://www.meetup.com/rustdc/events/317792196/)
 * 2027-01-20 | Hybrid (Vancouver, CA) | [Vancouver Rust](https://www.meetup.com/vancouver-rust)
-    * [**Rust Study/Hack/Hang-out**](https://www.meetup.com/vancouver-rust/events/316292872/)
+    * [**Where Did the Bad Row Go?**](https://www.meetup.com/vancouver-rust/events/316292872/)
+* 2027-01-21 | Virtual | [Rust 🦀 Maven](https://luma.com/rust-maven)
+    * [**Writing Cryptographic Applications in Rust**](https://luma.com/eg2a9p5s)
+* 2027-01-21 | Virtual (Tel Aviv-Yafo, IL) | [Code Mavens 🦀 - 🐍 - 🐪](https://www.meetup.com/code-mavens)
+    * [**Writing Cryptographic Applications in Rust - by Shachar Langbeheim**](https://www.meetup.com/code-mavens/events/317894361/)
+* 2027-01-25 | Virtual | [Cot.rs](https://discord.cot.rs/)
+    * [**Cot.rs Monthly Town Hall**](https://discord.gg/QJS9G4AKp?event=1483942519350759444)
+* 2027-01-26 | Virtual (Dallas, TX, US) | [Dallas Rust User Meetup](https://www.meetup.com/dallasrust)
+    * [**Fourth Tuesday Rust Bookclub**](https://www.meetup.com/dallasrust/events/317041534/)
 
 ### Europe
 * 2027-01-12 | Luzern, CH | [Rust Talks Luzern](https://rust-luzern.ch/)
@@ -291,6 +297,10 @@ Rusty Events between 2026-12-30 - 2027-01-27 🦀
     * [**Rust Meetup Geneva**](https://www.posttenebraslab.ch/wiki/events/monthly_meeting/rust_meetup)
 * 2027-01-19 | Zürich, CH | [Rust Zürisee](https://www.meetup.com/rust-zurich)
     * [**Rust and Robotics**](https://www.meetup.com/rust-zurich/events/317759155/)
+* 2027-01-21 | Milano, IT | [Rust Language Milan](https://www.meetup.com/rust-language-milano)
+    * [**From Curiosity to Capability: Build Your Own Device Swarm**](https://www.meetup.com/rust-language-milan/events/317746345/)
+* 2027-01-21 | Utrecht, NL | [RustNL](https://www.meetup.com/rust-amsterdam)
+    * [**Rust Embedded in Utrecht**](https://www.meetup.com/rust-nederland/events/316211220/)
 
 ### North America
 * 2027-01-02 | Boston, MA, US | [Boston Rust Meetup](https://www.meetup.com/bostonrust)
@@ -301,12 +311,18 @@ Rusty Events between 2026-12-30 - 2027-01-27 🦀
     * [**Rust iterators and streams**](https://www.meetup.com/stl-rust/events/316900080/)
 * 2027-01-09 | Boston, MA, US | [Boston Rust Meetup](https://www.meetup.com/bostonrust)
     * [**Allston Rust Lunch, Jan 9**](https://www.meetup.com/bostonrust/events/317664743/)
+* 2027-01-14 | Lehi, UT, US | [Utah Rust](https://www.meetup.com/utah-rust)
+    * [**Jan Rust Meetup**](https://www.meetup.com/utah-rust/events/318008144/)
 * 2027-01-16 | Boston, MA, US | [Boston Rust Meetup](https://www.meetup.com/bostonrust)
     * [**Somerville Union Square Rust Lunch, Jan 16**](https://www.meetup.com/bostonrust/events/317664747/)
 * 2027-01-19 | San Francisco, CA, US | [San Francisco Rust Study Group](https://www.meetup.com/san-francisco-rust-study-group)
     * [**Rust Hacking in Person**](https://www.meetup.com/san-francisco-rust-study-group/events/317783097/)
 * 2027-01-20 | Hybrid (Vancouver, CA) | [Vancouver Rust](https://www.meetup.com/vancouver-rust)
-    * [**Rust Study/Hack/Hang-out**](https://www.meetup.com/vancouver-rust/events/316292872/)
+    * [**Where Did the Bad Row Go?**](https://www.meetup.com/vancouver-rust/events/316292872/)
+* 2027-01-21 | Boston, MA, US | [Boston Rust Meetup](https://www.meetup.com/bostonrust)
+    * [**Evening Boston Rust Meetup, Jan 21**](https://www.meetup.com/bostonrust/events/317877189/)
+* 2027-01-23 | Boston, MA, US | [Boston Rust Meetup](https://www.meetup.com/bostonrust)
+    * [**Boston Common Rust Lunch, Jan 23**](https://www.meetup.com/bostonrust/events/317664750/)
 
 If you are running a Rust event please add it to the [calendar] to get
 it mentioned here. Please remember to add a link to the event too.
