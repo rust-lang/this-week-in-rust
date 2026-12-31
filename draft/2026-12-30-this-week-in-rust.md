@@ -73,7 +73,9 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ## Crate of the Week
 
-<!-- COTW goes here -->
+This week's crate is [du-t3](https://crates.io/crates/du-t3), a dependent type theory eDSL that runs directly inside Rust.
+
+Thanks to [Lev Zlotnik](https://users.rust-lang.org/t/crate-of-the-week/2704/1754) for the self-suggestion!
 
 [Please submit your suggestions and votes for next week][submit_crate]!
 
@@ -127,7 +129,6 @@ If you are a feature implementer and would like your RFC to appear on the above 
 label to your RFC along with a comment providing testing instructions and/or guidance on which aspect(s) of the feature
 need testing.
 
-
 ## Call for Participation - Events
 
 Are you a new or experienced speaker looking for a place to share something cool? This section highlights events that are being planned and are accepting submissions to join their event as a speaker.
@@ -139,7 +140,55 @@ If you are an event organizer hoping to expand the reach of your event, please s
 
 ## Updates from the Rust Project
 
-<!-- Rust updates go here -->
+430 pull requests were [merged in the last week][merged]
+
+[merged]: https://github.com/search?q=is%3Apr+org%3Arust-lang+is%3Amerged+merged%3A2026-12-22..2026-12-29
+
+#### Compiler
+* [cleanup pre-lto bitcode once LTO is done](https://github.com/rust-lang/rust/pull/167639)
+* [do temporary lifetime extension in a single pass](https://github.com/rust-lang/rust/pull/165229)
+* [don't inline large closures anymore](https://github.com/rust-lang/rust/pull/167038)
+* [give each thread it's own `canonicalizer_states,` to reduce the contention](https://github.com/rust-lang/rust/pull/168010)
+* [lint transmutes into uninhabited types in `invalid_value`](https://github.com/rust-lang/rust/pull/168120)
+* [perf: collect `potentially_region_dependent_goals` lazily when we actually need them](https://github.com/rust-lang/rust/pull/167990)
+* [place the drop glue of coroutines next to the coroutine itself](https://github.com/rust-lang/rust/pull/167776)
+* [pre-allocate def ids for fresh lifetimes during resolution](https://github.com/rust-lang/rust/pull/167989)
+* [reject default items in inherent impls](https://github.com/rust-lang/rust/pull/167512)
+
+#### Library
+* [add `Vec::try_from_fn`](https://github.com/rust-lang/rust/pull/167977)
+* [fix unsoundness in `BTreeMap` mutable iteration `Debug` impls](https://github.com/rust-lang/rust/pull/167158)
+* [fmt: implement `Debug` for `Formatter`](https://github.com/rust-lang/rust/pull/166245)
+
+#### Cargo
+* [avoid acquiring the shell mutex in the resolver hot path](https://github.com/rust-lang/cargo/pull/17996)
+* [config: split `Scope::Path` into `User` and `Local`](https://github.com/rust-lang/cargo/pull/17919)
+* [stabilize `-Cembed-metadata=no` as rlib default behavior](https://github.com/rust-lang/cargo/pull/17533)
+* [stop passing a dead host `-L` with `--target`](https://github.com/rust-lang/cargo/pull/17954)
+* [gc: track and clean whole workspace output directories](https://github.com/rust-lang/cargo/pull/17524)
+* [git cli vcs detection](https://github.com/rust-lang/cargo/pull/17971)
+
+#### Rustdoc
+* [fix panic on multi-byte whitespace in `unescaped_backticks` lint](https://github.com/rust-lang/rust/pull/168092)
+* [preserve full URL in `bare_urls` bracket suggestion](https://github.com/rust-lang/rust/pull/168138)
+
+#### Clippy
+* [add new lint: `matches_with_unrelated_if`](https://github.com/rust-lang/rust-clippy/pull/17910)
+* [fix `len_without_is_empty` ICE in const trait item](https://github.com/rust-lang/rust-clippy/pull/18292)
+* [fix `redundant_closure_call` false positives in the `gen` closures](https://github.com/rust-lang/rust-clippy/pull/18276)
+* [fix release instruction for clippy-utils](https://github.com/rust-lang/rust-clippy/pull/18288)
+* [fix: suggest `!=` for types with total ordering](https://github.com/rust-lang/rust-clippy/pull/18235)
+* [`mem_replace_with_default`: don't lint in const contexts](https://github.com/rust-lang/rust-clippy/pull/18261)
+* [`needless_bitwise_bool`: suggest a smaller diff](https://github.com/rust-lang/rust-clippy/pull/16714)
+
+#### Rust-Analyzer
+* [`StaticIndex::add_file`: use the entry API to lookup-or-insert in `def_map`](https://github.com/rust-lang/rust-analyzer/pull/23924)
+* [don't panic on normalization failure for `drop_glue()`](https://github.com/rust-lang/rust-analyzer/pull/23879)
+* [expand `$(...)?` in macro output for every matched value](https://github.com/rust-lang/rust-analyzer/pull/23899)
+* [expand macro and go to definition on a derive inside `cfg_attr`](https://github.com/rust-lang/rust-analyzer/pull/23897)
+* [sync `obligations_for_self_ty()`](https://github.com/rust-lang/rust-analyzer/pull/23912)
+* [use `attach_db_allow_change` in `analysis-stats --parallel`](https://github.com/rust-lang/rust-analyzer/pull/23903)
+* [harmonize conditions in `FindUsages::{found_name,found_name_ref}`](https://github.com/rust-lang/rust-analyzer/pull/23925)
 
 ### Rust Compiler Performance Triage
 
@@ -272,7 +321,12 @@ Please see the latest [Who's Hiring thread on r/rust](INSERT_LINK_HERE)
 
 # Quote of the Week
 
-<!-- QOTW goes here -->
+> Again, not a single Rustacean
+> provided a quote nomination
+> And in my state of desperation
+> Have here ye my rhymed lamentation.
+
+– llogiq, exactly here
 
 [Please submit quotes and vote for next week!](https://users.rust-lang.org/t/twir-quote-of-the-week/328)
 
