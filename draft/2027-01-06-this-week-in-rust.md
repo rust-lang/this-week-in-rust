@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [video] [series] [Build a Wallet API in Rust — Part 21: Real-Time Updates with WebSockets in Axum](https://www.youtube.com/watch?v=pf_1Xy2HNOo)
+
 ### Research
 
 ### Miscellaneous
