@@ -94,6 +94,17 @@ def check_truncated_title(tag):
     if title and title.endswith('...') and len(title) == 70:
         diagnostics.warn(f'this link title may be unintentionally truncated: {repr(title)}')
 
+
+def check_link_format(tag):
+    """Warn about common submission mistakes in community updates."""
+    if tag.find_parent('li'):
+        suffix = tag.next_sibling
+        if isinstance(suffix, str) and re.match(r'^\s*:\s*\S', suffix):
+            diagnostics.warn(f"{tag.get('href')}: include the description inside the link text")
+    elif tag.parent.name == 'p' and tag.parent.get_text(strip=True) == tag.get_text(strip=True):
+        diagnostics.warn(f"{tag.get('href')}: put this link in a list item starting with '* '")
+
+
 def check_suspicious(domain, url):
   if RE_GITHUB_REPO.match(url):
     diagnostics.warn(f"link {url} is directly to a GitHub repo; "
@@ -132,6 +143,7 @@ def extract_links(filename, html, *, deny_project_tooling_links=False):
                 diagnostics.error(f'{link}: {PROJECT_TOOLING_LINK_ERROR}')
             if strict_mode:
                 check_truncated_title(tag)
+                check_link_format(tag)
                 trimmed_url = parse_url(filename, link)
                 urls.append(trimmed_url)
         else:
