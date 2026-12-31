@@ -51,6 +51,7 @@ and just ask the editors to select the category.
 See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575 -->
 
 ### Observations/Thoughts
+* [Securing Rust's supply chain with Trusted Publishing (and the mistakes to avoid)](https://kerkour.com/trusted-publishing)
 * [Rust in 2027: Runtime safety as the new normal](https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/)
 * [Put the design where the proof can see it](https://debasishg.github.io/blog/proof-centralize/)
 * [Inside a Provably Safe GPU Kernel: From Spec to Proof](https://nihalpasham.github.io/posts/inside-a-provably-safe-gpu-kernel/)
