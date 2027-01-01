@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Rust cargo audit & Cargo.lock CVE Scanning: Why Cargo.toml Misses Transitive Bugs](https://neuroboy.ai/blog/rust-cargo-lock-cve-auditing)
+
 ### Research
 
 ### Miscellaneous
