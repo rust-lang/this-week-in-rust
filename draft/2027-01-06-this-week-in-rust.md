@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Bank reconciliation algorithm: matching invoices to transactions with subset-sum in Rust](https://github.com/shiftline-tw/docrush/discussions/8)
+
 ### Research
 
 ### Miscellaneous
