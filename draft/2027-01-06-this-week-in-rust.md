@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [OpenZebra v3.0: A 33k-LOC Pure-Rust Project Scheduling & Dual-Mode Workforce Engine Across 5 Domains](https://rollui.hashnode.dev/openzebra-v3-0-a-33k-loc-pure-rust-project-scheduling-dual-mode-workforce-engine-across-5-domains)
+
 ### Rust Walkthroughs
 
 ### Research
