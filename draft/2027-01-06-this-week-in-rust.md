@@ -50,6 +50,7 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Would I bet a production team on an AI-era language? Blood, Rattle, Go and Rust, measured](https://medium.com/@yuseferi/would-i-bet-a-production-team-on-an-ai-era-language-blood-rattle-go-and-rust-measured-ebd22cfb298d)
 ### Rust Walkthroughs
 
 ### Research
