@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [How I Replaced the Windows 11 Taskbar in Rust (Without Hurting Fullscreen Game FPS)](https://fruyorsan.github.io/Kiro/blog/replacing-windows-taskbar-in-rust.html)
+
 ### Research
 
 ### Miscellaneous
