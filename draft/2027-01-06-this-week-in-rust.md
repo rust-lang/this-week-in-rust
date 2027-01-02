@@ -50,6 +50,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Observations/Thoughts
 
+* [Why we built OCRDocx in pure Rust instead of wrapping Python](https://ocrdocx.com/blog/why-we-built-ocrdocx-in-pure-rust)
+
 ### Rust Walkthroughs
 
 ### Research
