@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Rust Synchronization Primitives Explained: Mutex, RwLock, CondVar, Lock-Free Atomics](https://medium.com/@alan0408yuan/rust-synchronization-primitives-explained-mutex-rwlock-070c06e317bb)
+
 ### Research
 
 ### Miscellaneous
