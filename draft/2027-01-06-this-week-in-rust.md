@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Building a Zero-Framework Auto-Updater in Pure Rust: 5 Lessons From Ramo 0.20 to 0.20.2](https://dev.to/sansan_wang/building-a-zero-framework-auto-updater-in-pure-rust-5-lessons-from-ramo-020-to-0202-4poo)
+
 ### Research
 
 ### Miscellaneous
