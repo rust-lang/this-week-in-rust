@@ -52,6 +52,8 @@ See here for details: https://github.com/rust-lang/this-week-in-rust/issues/8575
 
 ### Rust Walkthroughs
 
+* [Rust CPU Performance Optimization](https://medium.com/@alan0408yuan/rust-performance-optimization-3b848199e916)
+
 ### Research
 
 ### Miscellaneous
